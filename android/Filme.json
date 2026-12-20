@@ -1,0 +1,81 @@
+{
+  "name": "Filme",
+  "icon": "",
+  "list": [
+    {
+      "name": "Netflix",
+      "icon": "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/addons/plugin.video.themoviedb.helper//resources/icons/themoviedb/default.png",
+      "path": "plugin://plugin.video.themoviedb.helper/?primary_release_date.gte=T-1460&primary_release_date.lte=T-0&info=discover&sort_by=primary_release_date.desc&tmdb_id=None&tmdb_type=movie&watch_region=CH&with_genres=28%20%2f%2012%20%2f%2016%20%2f%2035%20%2f%2080%20%2f%2018%20%2f%2010751%20%2f%2014%20%2f%2036%20%2f%2027%20%2f%209648%20%2f%2010749%20%2f%20878%20%2f%2010770%20%2f%2053%20%2f%2010752%20%2f%2037&with_id=True&with_original_language=en%7cfr%7cde%7cit&with_separator=OR&with_watch_providers=8&without_genres=99"
+    },
+    {
+      "name": "Amazon",
+      "icon": "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/addons/plugin.video.themoviedb.helper//resources/icons/themoviedb/default.png",
+      "path": "plugin://plugin.video.themoviedb.helper/?primary_release_date.gte=T-3650&primary_release_date.lte=T-0&info=discover&sort_by=primary_release_date.desc&tmdb_id=None&tmdb_type=movie&watch_region=CH&with_genres=28%20%2f%2012%20%2f%2016%20%2f%2035%20%2f%2080%20%2f%2018%20%2f%2010751%20%2f%2014%20%2f%2036%20%2f%2027%20%2f%209648%20%2f%2010749%20%2f%20878%20%2f%2010770%20%2f%2053%20%2f%2010752%20%2f%2037&with_id=True&with_original_language=en%7cfr%7cde%7cit&with_separator=OR&with_watch_providers=119&without_genres=99"
+    },
+    {
+      "name": "Blue TV",
+      "icon": "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/addons/plugin.video.themoviedb.helper//resources/icons/themoviedb/default.png",
+      "path": "plugin://plugin.video.themoviedb.helper/?primary_release_date.gte=T-3650&primary_release_date.lte=T-0&info=discover&sort_by=primary_release_date.desc&tmdb_id=None&tmdb_type=movie&watch_region=CH&with_genres=28%20%2f%2012%20%2f%2016%20%2f%2035%20%2f%2080%20%2f%2018%20%2f%2010751%20%2f%2014%20%2f%2036%20%2f%2027%20%2f%209648%20%2f%2010749%20%2f%20878%20%2f%2010770%20%2f%2053%20%2f%2010752%20%2f%2037&with_id=True&with_original_language=en%7cfr%7cde%7cit&with_separator=OR&with_watch_providers=150&without_genres=99"
+    },
+    {
+      "name": "Disney+",
+      "icon": "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/addons/plugin.video.themoviedb.helper//resources/icons/themoviedb/default.png",
+      "path": "plugin://plugin.video.themoviedb.helper/?primary_release_date.gte=T-2190&primary_release_date.lte=T-0&info=discover&sort_by=primary_release_date.desc&tmdb_id=None&tmdb_type=movie&watch_region=CH&with_genres=28%20%2f%2012%20%2f%2016%20%2f%2035%20%2f%2080%20%2f%2018%20%2f%2010751%20%2f%2014%20%2f%2036%20%2f%2027%20%2f%209648%20%2f%2010749%20%2f%20878%20%2f%2010770%20%2f%2053%20%2f%2010752%20%2f%2037&with_id=True&with_original_language=en%7cfr%7cde%7cit&with_separator=OR&with_watch_providers=337&without_genres=99"
+    },
+    {
+      "name": "Paramount+",
+      "icon": "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/addons/plugin.video.themoviedb.helper//resources/icons/themoviedb/default.png",
+      "path": "plugin://plugin.video.themoviedb.helper/?primary_release_date.gte=T-7300&primary_release_date.lte=T-0&info=discover&sort_by=primary_release_date.desc&tmdb_id=None&tmdb_type=movie&watch_region=CH&with_genres=28%20%2f%2012%20%2f%2016%20%2f%2035%20%2f%2080%20%2f%2018%20%2f%2010751%20%2f%2014%20%2f%2036%20%2f%2027%20%2f%209648%20%2f%2010749%20%2f%20878%20%2f%2010770%20%2f%2053%20%2f%2010752%20%2f%2037&with_id=True&with_original_language=en%7cfr%7cde%7cit&with_separator=OR&with_watch_providers=531&without_genres=99"
+    },
+    {
+      "name": "Play Suisse",
+      "icon": "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/addons/plugin.video.themoviedb.helper//resources/icons/themoviedb/default.png",
+      "path": "plugin://plugin.video.themoviedb.helper/?primary_release_date.gte=T-14600&primary_release_date.lte=T-0&info=discover&sort_by=primary_release_date.desc&tmdb_id=None&tmdb_type=movie&watch_region=CH&with_genres=28%20%2f%2012%20%2f%2016%20%2f%2035%20%2f%2080%20%2f%2018%20%2f%2010751%20%2f%2014%20%2f%2036%20%2f%2027%20%2f%2010402%20%2f%209648%20%2f%2010749%20%2f%20878%20%2f%2010770%20%2f%2053%20%2f%2010752%20%2f%2037&with_id=True&with_original_language=en%7cfr%7cde%7cit&with_separator=OR&with_watch_providers=691&without_genres=99"
+    },
+    {
+      "name": "Apple TV",
+      "icon": "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/addons/plugin.video.themoviedb.helper//resources/icons/themoviedb/default.png",
+      "path": "plugin://plugin.video.themoviedb.helper/?primary_release_date.gte=T-7300&primary_release_date.lte=T-0&info=discover&sort_by=primary_release_date.desc&tmdb_id=None&tmdb_type=movie&watch_region=CH&with_genres=28%20%2f%2012%20%2f%2016%20%2f%2035%20%2f%2080%20%2f%2018%20%2f%2010751%20%2f%2014%20%2f%2036%20%2f%2027%20%2f%209648%20%2f%2010749%20%2f%20878%20%2f%2010770%20%2f%2053%20%2f%2010752%20%2f%2037&with_id=True&with_original_language=en%7cfr%7cde%7cit&with_separator=OR&with_watch_providers=2&without_genres=99"
+    },
+    {
+      "name": "Apple TV+",
+      "icon": "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/addons/plugin.video.themoviedb.helper//resources/icons/themoviedb/default.png",
+      "path": "plugin://plugin.video.themoviedb.helper/?primary_release_date.gte=T-7300&primary_release_date.lte=T-0&info=discover&sort_by=primary_release_date.desc&tmdb_id=None&tmdb_type=movie&watch_region=CH&with_genres=28%20%2f%2012%20%2f%2016%20%2f%2035%20%2f%2080%20%2f%2018%20%2f%2010751%20%2f%2014%20%2f%2036%20%2f%2027%20%2f%209648%20%2f%2010749%20%2f%20878%20%2f%2010770%20%2f%2053%20%2f%2010752%20%2f%2037&with_id=True&with_original_language=en%7cfr%7cde%7cit&with_separator=OR&with_watch_providers=350&without_genres=99"
+    },
+    {
+      "name": "Sky",
+      "icon": "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/addons/plugin.video.themoviedb.helper//resources/icons/themoviedb/default.png",
+      "path": "plugin://plugin.video.themoviedb.helper/?primary_release_date.gte=T-3650&primary_release_date.lte=T-0&info=discover&sort_by=primary_release_date.desc&tmdb_id=None&tmdb_type=movie&watch_region=CH&with_genres=28%20%2f%2012%20%2f%2016%20%2f%2035%20%2f%2080%20%2f%2018%20%2f%2010751%20%2f%2014%20%2f%2036%20%2f%2027%20%2f%2010402%20%2f%209648%20%2f%2010749%20%2f%20878%20%2f%2010770%20%2f%2053%20%2f%2010752%20%2f%2037&with_id=True&with_original_language=en%7cfr%7cde%7cit&with_separator=OR&with_watch_providers=210&without_genres=99"
+    },
+    {
+      "name": "Sky Store",
+      "icon": "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/addons/plugin.video.themoviedb.helper//resources/icons/themoviedb/default.png",
+      "path": "plugin://plugin.video.themoviedb.helper/?primary_release_date.gte=T-7300&primary_release_date.lte=T-0&info=discover&sort_by=primary_release_date.desc&tmdb_id=None&tmdb_type=movie&watch_region=CH&with_genres=28%20%2f%2012%20%2f%2016%20%2f%2035%20%2f%2080%20%2f%2018%20%2f%2010751%20%2f%2014%20%2f%2036%20%2f%2027%20%2f%209648%20%2f%2010749%20%2f%20878%20%2f%2010770%20%2f%2053%20%2f%2010752%20%2f%2037&with_id=True&with_original_language=en%7cfr%7cde%7cit&with_separator=OR&with_watch_providers=130&without_genres=99"
+    },
+    {
+      "name": "Filme Neuheiten",
+      "icon": "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/addons/plugin.video.themoviedb.helper//resources/icons/themoviedb/default.png",
+      "path": "plugin://plugin.video.themoviedb.helper/?primary_release_date.gte=T-548&primary_release_date.lte=T-0&info=discover&sort_by=primary_release_date.desc&tmdb_id=None&tmdb_type=movie&watch_region=CH&with_genres=28%20%2f%2012%20%2f%2016%20%2f%2035%20%2f%2080%20%2f%2018%20%2f%2010751%20%2f%2014%20%2f%2036%20%2f%2027%20%2f%209648%20%2f%2010749%20%2f%20878%20%2f%2010770%20%2f%2053%20%2f%2010752%20%2f%2037&with_id=True&with_original_language=en%7cfr%7cde&with_separator=OR&with_watch_providers=8%20%2f%20119%20%2f%20337%20%2f%202%20%2f%20210%20%2f%20531%20%2f%20350%20%2f%20150%20%2f%20691&with_runtime.gte=70&without_genres=99%20%2f%2010770"
+    },
+    {
+      "name": "Filme Entdecken",
+      "icon": "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/addons/plugin.video.themoviedb.helper//resources/icons/themoviedb/default.png",
+      "path": "plugin://plugin.video.themoviedb.helper/?primary_release_date.gte=T-3650&primary_release_date.lte=T-134&info=discover&sort_by=primary_release_date.desc&tmdb_id=None&tmdb_type=movie&watch_region=DE&with_genres=28%20%2f%2012%20%2f%2016%20%2f%2035%20%2f%2080%20%2f%2018%20%2f%2010751%20%2f%2014%20%2f%2036%20%2f%2027%20%2f%209648%20%2f%2010749%20%2f%20878%20%2f%2010770%20%2f%2053%20%2f%2010752%20%2f%2037&with_id=True&with_original_language=en%7cfr%7cde%7cit%7ces&with_separator=OR&with_watch_providers=8%20%2f%209%20%2f%20337%20%2f%20350%20%2f%202%20%2f%2029%20%2f%20531%20%2f%203%20%2f%20130%20%2f%20133&without_genres=99&without_keywords=298480%20%2f%20207317%20%2f%20328914%20%2f%201991%20%2f%20327150"
+    },
+    {
+      "name": "Alle Filme Neuheiten",
+      "icon": "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/addons/plugin.video.themoviedb.helper//resources/icons/themoviedb/default.png",
+      "path": "plugin://plugin.video.themoviedb.helper/?primary_release_date.gte=T-548&primary_release_date.lte=T-0&info=discover&sort_by=primary_release_date.desc&tmdb_id=None&tmdb_type=movie&watch_region=CH&with_genres=28%20%2f%2012%20%2f%2016%20%2f%2035%20%2f%2080%20%2f%2018%20%2f%2010751%20%2f%2014%20%2f%2036%20%2f%2027%20%2f%209648%20%2f%2010749%20%2f%20878%20%2f%2010770%20%2f%2053%20%2f%2010752%20%2f%2037&with_id=True&with_original_language=en%7cfr%7cde&with_separator=OR&with_runtime.gte=70&without_genres=99%20%2f%2010770"
+    },
+    {
+      "name": "Populärste Filme",
+      "icon": "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/addons/plugin.video.themoviedb.helper//resources/icons/themoviedb/default.png",
+      "path": "plugin://plugin.video.themoviedb.helper/?primary_release_date.gte=T-548&primary_release_date.lte=T-0&info=discover&sort_by=popularity.desc&tmdb_id=None&tmdb_type=movie&watch_region=CH&with_genres=28%20%2f%2012%20%2f%2016%20%2f%2035%20%2f%2080%20%2f%2018%20%2f%2010751%20%2f%2014%20%2f%2036%20%2f%2027%20%2f%209648%20%2f%2010749%20%2f%20878%20%2f%2010770%20%2f%2053%20%2f%2010752%20%2f%2037&with_id=True&with_original_language=en%7cfr%7cde&with_separator=OR&with_runtime.gte=70&without_genres=99%20%2f%2010770"
+    },
+    {
+      "name": "Filme Neuheiten 2",
+      "icon": "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/addons/plugin.video.themoviedb.helper//resources/icons/themoviedb/discover.png",
+      "path": "plugin://plugin.video.themoviedb.helper/?info=discover&with_id=True&tmdb_type=movie&sort_by=primary_release_date.desc&with_genres=12%7C28%7C16%7C18%7C27%7C35%7C10752%7C80%7C10749%7C9648%7C878%7C53%7C37&without_genres=99%7C10402%7C10770&watch_region=CH&with_watch_providers=119%7C350%7C337%7C8%7C531%7C210%7C150&release_date.gte=1.1.2000&release_date.lte=-21&with_origin_country=US&with_original_language=en%7Cfr%7Cde"
+    }
+  ]
+}
