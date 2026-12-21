@@ -30,7 +30,7 @@
     {
       "name": "Play Suisse",
       "icon": "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/addons/plugin.video.themoviedb.helper//resources/icons/themoviedb/default.png",
-      "path": "plugin://plugin.video.themoviedb.helper/?primary_release_date.gte=T-14600&primary_release_date.lte=T-0&info=discover&sort_by=primary_release_date.desc&tmdb_id=None&tmdb_type=movie&watch_region=CH&with_genres=28%20%2f%2012%20%2f%2016%20%2f%2035%20%2f%2080%20%2f%2018%20%2f%2010751%20%2f%2014%20%2f%2036%20%2f%2027%20%2f%2010402%20%2f%209648%20%2f%2010749%20%2f%20878%20%2f%2010770%20%2f%2053%20%2f%2010752%20%2f%2037&with_id=True&with_original_language=en%7cfr%7cde%7cit&with_separator=OR&with_watch_providers=691&without_genres=99"
+      "path": "plugin://plugin.video.themoviedb.helper/?primary_release_date.gte=T-14600&primary_release_date.lte=T-0&info=discover&sort_by=primary_release_date.desc&tmdb_id=None&tmdb_type=movie&watch_region=CH&with_genres=28%20%2f%2012%20%2f%2016%20%2f%2035%20%2f%2080%20%2f%2018%20%2f%2010751%20%2f%2014%20%2f%2036%20%2f%2027%20%2f%209648%20%2f%2010749%20%2f%20878%20%2f%2010770%20%2f%2053%20%2f%2010752%20%2f%2037&with_id=True&with_original_language=en%7cfr%7cde%7cit&with_separator=OR&with_watch_providers=691&with_runtime.gte=60&without_genres=99%20%2f%2010402"
     },
     {
       "name": "Apple TV",
