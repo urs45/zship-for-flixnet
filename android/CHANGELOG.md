@@ -1,5 +1,8 @@
 # zShip Android – Update-Changelog
 
+## 734.2 – Revision 3
+- Kellerkino, MegaKino Scraper update und neuer FilmFrei24 Scraper ergänzt.
+
 ## 582.1 – Revision 1
 - Referenz: Build #582, Commit 859955b536a97a3a15cbc1c769827c17d79c6b81.
 - 32 Provider-Dateien aus `sites/` und 23 freigegebene Python-Hilfsmodule.

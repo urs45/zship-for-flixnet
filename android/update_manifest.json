@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 1,
-  "version": "582.1",
-  "sha256": "1afdfb111bef799f7af8e263cf750cff3161df3c4faceab7dbb45dc0df48bbef",
-  "description": "Erste signierte Android-Update-Referenz: Python-Module aus Build #582; keine Funktionsänderungen.",
-  "signature": "TQKIFUuZbILNGjWKRZqAZQ+3zodMmieZFeLDcbK2gzHUce1a1GCIW7pe26nvd9+M+wXkJGObSLHRGTO5hlVdiCeLwViVVplx8phiwpg8n2MdHUEygi2IbFplaWPywt6zPgdQGUzUgOoShrBPSRmyBz1YHPtku99XrNWSnz7pVmHLNspIiC9VbCsZM8QrtE5jZa7OtqFea5FRGl1zLiqF8kCNEORh3e2ERtWhCOcyo/1vRE2RxFpHymnPnGUKmKJVuAOFSxjXWfIW1EAecnA1DEho3ALYCWXFllg6J3O4ZQ7t/CIp6ZD7M3G5EYdSuWa7IC/unuQUMIq5zNzRVni2MbNEOLkaTmZF/LyKVpusGj7Aj96XNOWX+kouLbtYHUdOKHlYZTR0NYFmiiEPn88MB6zRilh33MiqtFnM/Ohcah9AVaWjFGz4K13hUTEz2vxaJGsSkJdpq3mgGoP3ct5lRCehBfu3qUeGMalQSyfTqacZqj3wXFfcHgstEB447ygC"
+  "revision": 3,
+  "version": "734.2",
+  "sha256": "aa0289592e70f3f905b1dcd36c1faa2c79e1f303a02fb37aaf559efc78a68032",
+  "description": "Kellerkino, MegaKino Scraper update und neuer FilmFrei24 Scraper erg\u00E4nzt.",
+  "signature": "mxuUK4pN\u002BCwcWcfrfPPsxoj/wRrMsNhSwRJIT\u002BrgEOJmTSLn8GWF18RG0rLCXF7lz\u002Bhoy8zR6QTSHA/0VrqdikvbDbHT4BtwtqCO7N8FZywpLc/K9nlZICctFKn6JlfaBi8OXTFTQJaEdBNv6coI80FfCkAiVAuxgdeR5GT\u002BHvQNZNu3DPpEZT9vbSvVJBGx5OOW3NJYTO19zw5VEyFWca4YNAVqe8cu6usQY7n\u002BPBBODhdg1cdPxtKrQJt4CdU96wUsYe171kwCEabMAX1mfwMEh8EIQzCrvzaKUbvU1t0UQjhy9MZULu2mqF3mCF1Ht/cTKYMBplYucpT8R1KHUK3S\u002BvIVTak19V9iwke6HeBRKDi4t42MOt96JraHzmfKQ3szYLnAqdqNijm1ZFMekMj07qcWSHIdflmVO6Jqope1bd/fDjwavaNw31jAUxh5iNVMQrvJfWj0ZfKYownBYWvopAr6vkple99duuZgzKRBOkKjkGazvNMNXKdJ14ad"
 }
