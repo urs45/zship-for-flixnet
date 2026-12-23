@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 4,
-  "version": "734.3",
-  "sha256": "b1c8bf7015ce2903a2431518f59771e80ebc3020fb219933cad9582db7b939cb",
-  "description": "Kellerkino-Diagnose erweitert: Abrufe, HTML-Erkennung, Filter und Fehlerklassen im Debug-Log. Suchlogik unver\u00E4ndert.",
-  "signature": "BPfj/zAYje0tgp\u002Bl0r4gMetWAsXjmV0/VydCxjGNMEF5Re3L7zmnGdQeN1MOntPVNxXbMYmAL\u002Bv75XdXstv/avThVKfkPH8mBluWQT0kBfZ2Kns12cv3wxiRslyfdbCCwKeDzewoTffQcOR3kBdu9CrAEiKcUYrRV2gK\u002BjCRgp5cDCOsdDUdfS8QaFX4boyetjMpMlNneK37yEY2hFXgsKqv/r7D/w5py1\u002BVzNFf3L6McxqjxPZXr25\u002B4oR8xOsuHbJdpbbu6gnkUxpF/FQO7jN1kzxAiCkmi7G/br9By6\u002BOcePWxRmgXhV/VVjjGbp4dqqEw\u002BhKWkGAEXkr8TVk\u002BjxlEfBzZ9CnYq8YkNRLsAiP0p5VFOuK60lv1OLBoI5gVaoKni60FTYF6Vo0HweLoHoq0ila96fk4hZ9on5LX5fbRiJyaauWoXRZVgNa5G8eRyZKK99T5TW5Mof7AV16LngOaxguDQkQTtur1YAXTUNjWB8txL7tXKKktDJzqiMh"
+  "revision": 5,
+  "version": "734.4",
+  "sha256": "a70eb6eb77c5ae9a54a39562c63f7b964f104d8d71d71eb4bdfee2392ba83068",
+  "description": "Kellerkino: gezielte HTML-Strukturdiagnose der Detailantwort. Such- und Wiedergabelogik unver\u00E4ndert.",
+  "signature": "wXmkHu71zAzW/\u002B490DJNbDlDjio0VZ/rTUcit3m3\u002Bl9oEcEutoZt50JPbruOXN1CWrNhz/V8YtfLb8jp790qWi0n0ZtBeEM4Glh7l1WOTkJf4sHxph0QG\u002Bdu0FYwH7EvPOtQRylCleuqEBDNjCUZV1wREWXQs3lxLVgQIc2y\u002BHOpRmMTR/GI68jS\u002BQsrdtqnKg67dlSXybEpxa6mW7V\u002BHbVA9H\u002B1b1H12MmIuCO9puXmd8Heug72gPid2AculEhBnz\u002B2T3UzZ\u002Bqhh2P0q7kHsWBt0W6vIN3hlinXEnrXMxGZ4CcJ96v9Vtz13KPpGdbdpx4MslGNRm62JvoFfPZDZwIcxteVxFrp\u002Bq8Phs9cpF01fFiNsx\u002BPJuY0q5L674ohViuOCiDE1C/1jvuCH/h1knCrOowLw2tCEH4vfL97clXm\u002BgZi9Kb/O7iF\u002BHoBEk1Rt33VLjww1DQPMQXUUwR70vEo/N1I7WxID\u002Bla5nEZIAQzzyi\u002B3VrUkfBrMMxyIPLJ"
 }
