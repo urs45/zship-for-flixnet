@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 3,
-  "version": "734.2",
-  "sha256": "aa0289592e70f3f905b1dcd36c1faa2c79e1f303a02fb37aaf559efc78a68032",
-  "description": "Kellerkino, MegaKino Scraper update und neuer FilmFrei24 Scraper erg\u00E4nzt.",
-  "signature": "mxuUK4pN\u002BCwcWcfrfPPsxoj/wRrMsNhSwRJIT\u002BrgEOJmTSLn8GWF18RG0rLCXF7lz\u002Bhoy8zR6QTSHA/0VrqdikvbDbHT4BtwtqCO7N8FZywpLc/K9nlZICctFKn6JlfaBi8OXTFTQJaEdBNv6coI80FfCkAiVAuxgdeR5GT\u002BHvQNZNu3DPpEZT9vbSvVJBGx5OOW3NJYTO19zw5VEyFWca4YNAVqe8cu6usQY7n\u002BPBBODhdg1cdPxtKrQJt4CdU96wUsYe171kwCEabMAX1mfwMEh8EIQzCrvzaKUbvU1t0UQjhy9MZULu2mqF3mCF1Ht/cTKYMBplYucpT8R1KHUK3S\u002BvIVTak19V9iwke6HeBRKDi4t42MOt96JraHzmfKQ3szYLnAqdqNijm1ZFMekMj07qcWSHIdflmVO6Jqope1bd/fDjwavaNw31jAUxh5iNVMQrvJfWj0ZfKYownBYWvopAr6vkple99duuZgzKRBOkKjkGazvNMNXKdJ14ad"
+  "revision": 4,
+  "version": "734.3",
+  "sha256": "b1c8bf7015ce2903a2431518f59771e80ebc3020fb219933cad9582db7b939cb",
+  "description": "Kellerkino-Diagnose erweitert: Abrufe, HTML-Erkennung, Filter und Fehlerklassen im Debug-Log. Suchlogik unver\u00E4ndert.",
+  "signature": "BPfj/zAYje0tgp\u002Bl0r4gMetWAsXjmV0/VydCxjGNMEF5Re3L7zmnGdQeN1MOntPVNxXbMYmAL\u002Bv75XdXstv/avThVKfkPH8mBluWQT0kBfZ2Kns12cv3wxiRslyfdbCCwKeDzewoTffQcOR3kBdu9CrAEiKcUYrRV2gK\u002BjCRgp5cDCOsdDUdfS8QaFX4boyetjMpMlNneK37yEY2hFXgsKqv/r7D/w5py1\u002BVzNFf3L6McxqjxPZXr25\u002B4oR8xOsuHbJdpbbu6gnkUxpF/FQO7jN1kzxAiCkmi7G/br9By6\u002BOcePWxRmgXhV/VVjjGbp4dqqEw\u002BhKWkGAEXkr8TVk\u002BjxlEfBzZ9CnYq8YkNRLsAiP0p5VFOuK60lv1OLBoI5gVaoKni60FTYF6Vo0HweLoHoq0ila96fk4hZ9on5LX5fbRiJyaauWoXRZVgNa5G8eRyZKK99T5TW5Mof7AV16LngOaxguDQkQTtur1YAXTUNjWB8txL7tXKKktDJzqiMh"
 }

@@ -1,7 +1,7 @@
 # zShip Android – Update-Changelog
 
-## 734.2 – Revision 3
-- Kellerkino, MegaKino Scraper update und neuer FilmFrei24 Scraper ergänzt.
+## 734.3 – Revision 4
+- Kellerkino-Diagnose erweitert: Abrufe, HTML-Erkennung, Filter und Fehlerklassen im Debug-Log. Suchlogik unverändert.
 
 ## 582.1 – Revision 1
 - Referenz: Build #582, Commit 859955b536a97a3a15cbc1c769827c17d79c6b81.
