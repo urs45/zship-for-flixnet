@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 5,
-  "version": "734.4",
-  "sha256": "a70eb6eb77c5ae9a54a39562c63f7b964f104d8d71d71eb4bdfee2392ba83068",
-  "description": "Kellerkino: gezielte HTML-Strukturdiagnose der Detailantwort. Such- und Wiedergabelogik unver\u00E4ndert.",
-  "signature": "wXmkHu71zAzW/\u002B490DJNbDlDjio0VZ/rTUcit3m3\u002Bl9oEcEutoZt50JPbruOXN1CWrNhz/V8YtfLb8jp790qWi0n0ZtBeEM4Glh7l1WOTkJf4sHxph0QG\u002Bdu0FYwH7EvPOtQRylCleuqEBDNjCUZV1wREWXQs3lxLVgQIc2y\u002BHOpRmMTR/GI68jS\u002BQsrdtqnKg67dlSXybEpxa6mW7V\u002BHbVA9H\u002B1b1H12MmIuCO9puXmd8Heug72gPid2AculEhBnz\u002B2T3UzZ\u002Bqhh2P0q7kHsWBt0W6vIN3hlinXEnrXMxGZ4CcJ96v9Vtz13KPpGdbdpx4MslGNRm62JvoFfPZDZwIcxteVxFrp\u002Bq8Phs9cpF01fFiNsx\u002BPJuY0q5L674ohViuOCiDE1C/1jvuCH/h1knCrOowLw2tCEH4vfL97clXm\u002BgZi9Kb/O7iF\u002BHoBEk1Rt33VLjww1DQPMQXUUwR70vEo/N1I7WxID\u002Bla5nEZIAQzzyi\u002B3VrUkfBrMMxyIPLJ"
+  "revision": 6,
+  "version": "734.5",
+  "sha256": "037a86c545e92d2b51f371dc29c4bb4b6057b58dfcf516d0eba67c7165fa8025",
+  "description": "KKiste, MeineCloud, Streamcloud: Android-Aufrufvertrag, Eingabevalidierung, Zustandsreset, Fehlerdiagnose. Keine neue Wiedergabeschnittstelle.",
+  "signature": "JnCuJJevTpur9Wx6oGnFcqpK5yWipCHFsBNwGEj7n8ZoDz5QUehvbJKKsI7ver3EMz5i4xnWJgCjtW/snAiQDrlT5NzXwBc4EtytUEBYlyDXjOrGbB\u002BuYnOa2nUvFXhncHktSgfw7ugzls8ioZdDYTtFdclo/yr\u002BW7LigSrvYbOjaMGYHFIQvi1/4kir7MXkekMdMcDerjiYR9MQYDS1KFOVwwAbKj7/a3YKs\u002B77Qn5Kcrjk6SudCnxO1p9UbrPSvPrRQChX6p8PTPs/Wla\u002BpYkqjapDGiOM1jNzHGl7cDxLzE0sjBjCT\u002Bn9Z70MRJb6lwzN1Rdw62gZLNkWUabiXegkiewBNy7BuccC4WqEgvCac2\u002BECTn\u002BjFLekE2GGGWxYgvS9NNsvU7TcVJRPyqQkfZti9INodnxNqF4i3apgj7Yr2NpCJ5g8kgdzwbvt2TKSDLZhGoR9VhPaHzVvIDhzGB/7CWGfQwI83nRET/6wC3n5dZSq1Ocr4llXfhp\u002Blj9"
 }

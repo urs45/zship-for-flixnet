@@ -1,7 +1,7 @@
 # zShip Android – Update-Changelog
 
-## 734.4 – Revision 5
-- Kellerkino: gezielte HTML-Strukturdiagnose der Detailantwort. Such- und Wiedergabelogik unverändert.
+## 734.5 – Revision 6
+- KKiste, MeineCloud, Streamcloud: Android-Aufrufvertrag, Eingabevalidierung, Zustandsreset, Fehlerdiagnose. Keine neue Wiedergabeschnittstelle.
 
 ## 582.1 – Revision 1
 - Referenz: Build #582, Commit 859955b536a97a3a15cbc1c769827c17d79c6b81.
