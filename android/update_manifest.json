@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 6,
-  "version": "734.5",
-  "sha256": "037a86c545e92d2b51f371dc29c4bb4b6057b58dfcf516d0eba67c7165fa8025",
-  "description": "KKiste, MeineCloud, Streamcloud: Android-Aufrufvertrag, Eingabevalidierung, Zustandsreset, Fehlerdiagnose. Keine neue Wiedergabeschnittstelle.",
-  "signature": "JnCuJJevTpur9Wx6oGnFcqpK5yWipCHFsBNwGEj7n8ZoDz5QUehvbJKKsI7ver3EMz5i4xnWJgCjtW/snAiQDrlT5NzXwBc4EtytUEBYlyDXjOrGbB\u002BuYnOa2nUvFXhncHktSgfw7ugzls8ioZdDYTtFdclo/yr\u002BW7LigSrvYbOjaMGYHFIQvi1/4kir7MXkekMdMcDerjiYR9MQYDS1KFOVwwAbKj7/a3YKs\u002B77Qn5Kcrjk6SudCnxO1p9UbrPSvPrRQChX6p8PTPs/Wla\u002BpYkqjapDGiOM1jNzHGl7cDxLzE0sjBjCT\u002Bn9Z70MRJb6lwzN1Rdw62gZLNkWUabiXegkiewBNy7BuccC4WqEgvCac2\u002BECTn\u002BjFLekE2GGGWxYgvS9NNsvU7TcVJRPyqQkfZti9INodnxNqF4i3apgj7Yr2NpCJ5g8kgdzwbvt2TKSDLZhGoR9VhPaHzVvIDhzGB/7CWGfQwI83nRET/6wC3n5dZSq1Ocr4llXfhp\u002Blj9"
+  "revision": 7,
+  "version": "734.6",
+  "sha256": "94d5225f824d274c451346169fd6965b8b074e3cdd887f6cd914c0576584b122",
+  "description": "Analyse-Update: Debug-Z\u00E4hler und HTTP-Status der bestehenden KKiste-, MeineCloud- und Streamcloud-Aufrufe. Keine \u00C4nderung der Such- und Wiedergabelogik, keine zus\u00E4tzlichen Anfragen.",
+  "signature": "eB7Al/jVD34gF1aRBnK/jhxRbZxFnlKy\u002BrxGQ28jZpCG\u002BPv2EfC6evLDrWiWnL2uh1m0Dekr9Pykv9yOyBHq4E5ioF8zJoVC0ZF98Ym2lzoEbBqHPeUKPOQHe/hEeY7NFJzWHhs829w8cdNIE\u002BrXya5Bw\u002BsLbRDanvDdb0sXMRWd3Q9mjwle6Nv/Fo1cf0Hc1eGBYAvlBhf11XczIOI9Ng6ENEmgh9cND2B7cstoqL0CaMZvbgz8dcJfMuV6qvNfPalhhK2PYTZZcP\u002Be8vi5iVZ5eEKHKB3YxZKA5WJihZz\u002BY0Dg7\u002BkaeIlLXJc6tdL2n8YO7vaNSANz830xwXKJVJeKDhHazgmtN8jBsibgx6UZJty1SDjq04ecXUfnNcnQP0IO0V4aFqGhwfqsVwupNaR4fcMO8BLS4baOxRN8z5Nu3FGY9BpPYIqgDLNbdlExwRp8Cl/qvN9OqplOeGJnvQCOiIQHdF/ys663NC93rlCi4Ykf1oGildBD0ar7voGY"
 }

@@ -1,7 +1,7 @@
 # zShip Android – Update-Changelog
 
-## 734.5 – Revision 6
-- KKiste, MeineCloud, Streamcloud: Android-Aufrufvertrag, Eingabevalidierung, Zustandsreset, Fehlerdiagnose. Keine neue Wiedergabeschnittstelle.
+## 734.6 – Revision 7
+- Analyse-Update: Debug-Zähler und HTTP-Status der bestehenden KKiste-, MeineCloud- und Streamcloud-Aufrufe. Keine Änderung der Such- und Wiedergabelogik, keine zusätzlichen Anfragen.
 
 ## 582.1 – Revision 1
 - Referenz: Build #582, Commit 859955b536a97a3a15cbc1c769827c17d79c6b81.
