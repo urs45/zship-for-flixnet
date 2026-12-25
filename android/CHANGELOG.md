@@ -1,5 +1,8 @@
 # zShip Android – Update-Changelog
 
+## 734.17 – Revision 18
+- FlixiTV: HTTPS-Weiterleitungen bei Suche und Detailseiten, Hubu-Unterstuetzung und Diagnose. Identisch mit APK-Modulstand 734.17.
+
 ## 734.16 – Revision 17
 - FlixiTV und Modulstand 734.15 mit 15 Sekunden Hosterpruefung. Identisch mit dem APK-Modulpaket 734.16.
 

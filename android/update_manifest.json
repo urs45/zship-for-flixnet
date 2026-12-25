@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 17,
-  "version": "734.16",
-  "sha256": "7cc2995a247d0ac1db7eb67dd3cddc79bb63a62fbffd5506b869bc6d4b9be7af",
-  "description": "FlixiTV und Modulstand 734.15 mit 15 Sekunden Hosterpruefung. Identisch mit dem APK-Modulpaket 734.16.",
-  "signature": "gKsdWyIsgZELNB4npsZfI6qvvqt0wgbchNRleXqea6tHNPZhSCal39XHpPpOa\u002BfnGciI4GR04Jfy7FCLEFL0PDHgQuUBb4KykYta1m6CBxO\u002BX19KM2jHzW6004/uDhcHoKshPjdats49beHbE\u002BEbv3u2kZeRC/Emgvk6vRIxDkpMfrrDm/G6NU7ZhjV9OOz6a1YzGjeSv97C0xGa/CVI48gwkOZssR89qngy64ba5Qrdr8\u002BWeM\u002BU9NsEMsYZgMHTxgx7ciytu1FNs86Mu/BnOTjcj\u002BhI6I2ma/\u002Bs0P4Mx2Q2Yle4XDZmVRdE2LTZAeqLLzFxH71hHuBkNCOKSzj8AA2/zxbs0pcvkmUoPBZCTwq1eBWIWXDP5X2eXSNEihjQCHMu5eS1TnV7e3UBk7dLKUqRqllGFkjTzw0Rpq3tNgrCWcvr/OQCNaiuDFGI9FuAbhnlEryAT/26\u002Be53uB7UtyGpyEWr/BGRJcGZy5axM\u002BHNqKtfc6aCgEdkN7FyBT4N"
+  "revision": 18,
+  "version": "734.17",
+  "sha256": "57a2d8bf6a7e61af9ff4f7133168136712532ca61dceba1041664c5a6d200b70",
+  "description": "FlixiTV: HTTPS-Weiterleitungen bei Suche und Detailseiten, Hubu-Unterstuetzung und Diagnose. Identisch mit APK-Modulstand 734.17.",
+  "signature": "Ura3\u002B1tRtqImV0WjgACH3yzLdY7NieWEUu9QHFP7PEYUAeWJ4RU3I/8rEi/n5gC1IoliqR\u002Ba3Vl2G8SU/VE1EkKkDL7VwmNqOwAYvOmwB0pBZ6IOYsS9hs6aBr2mE1WE438BOPWzbLXvux/i2lB0NfhY/\u002BnJy0MmyeOhrPAZ\u002BBlOvMwVFllEltj7d2cTsxwzmivbKPeXyipME\u002BMiDqAOCzrX5euK8QVy0cE7s2nLuGPuG7qdtPf7dqvjQp6vrCLk3LytI/RvqHuE12vQh5DxumJq6xK9DarkGhFKmheBIVwPW3Z2iblpOkmzIqgoD5QH0Cg/oT53zR89n8XBrYNyhjNJcpp0lLOTGpL2eQBML8v/ajWDQV3kDpLo3r6lErj0MnnIx\u002Bx2D5Lj5Dg3kU8fweK9lOupQUoQ5a0fKq4JzXxplODJ5bq0bAO9SZjXEaY9uDTPI8PcKOlw2Z3qO6mTcJHo98Se\u002BTgSNgsvbUtE9lrWEWVq6T3q\u002BIZhi1wkXY7l"
 }
