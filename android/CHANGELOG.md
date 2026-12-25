@@ -1,7 +1,7 @@
 # zShip Android – Update-Changelog
 
-## 734.7 – Revision 8
-- SRF Play / Play Suisse: neue Maloney-Episoden 16–19, sicherer TMDb-Episodentitel-Fallback bei abweichender Nummerierung.
+## 734.8 – Revision 9
+- Play Suisse: separat als Film katalogisierte Serienepisoden anhand von eindeutigem Serien- und Episodentitel finden (z. B. Maloney). SRF Play und übrige Module unverändert.
 
 ## 582.1 – Revision 1
 - Referenz: Build #582, Commit 859955b536a97a3a15cbc1c769827c17d79c6b81.
