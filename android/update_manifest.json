@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 12,
-  "version": "734.11",
-  "sha256": "a5b1370418598528725d3fc3e0e1a89560c5af6ec048a77cd0af3e7a0e0ed5b9",
-  "description": "KinoGer: Pr\u00FCfung des Hostnamens, AllVideo-Registrierung und Diagnose der Hoster-Auswahl. StreamCloud und \u00FCbrige Anbieter unver\u00E4ndert.",
-  "signature": "utZ2r6ZHYXXKiEUBizDo/yUyu2TODprG7hhvvj\u002BMsxDad7jv4irHAroI\u002B4Bcob92xPQZdBwTigdIbT/MS\u002BWQFFVKzg\u002BEypji0\u002Bklppn/bWjVnZWm6axh2yYzYvZZlHlbAqr5ggxoqFl5Ui7C05xbaqSDPgXU\u002B87NNP1r58cSvY1QZmtFEAOSEz9AGnEBkG3dNIf\u002BY6NQxZUHJ9CivnKNxpDdpOLraLrEf5NEHyKgVAKAlyzOrTWnNwuoNP4VwuktVmQo9Cj9pIeWRq5ag2BPQogCY6A0TjKjPqNc1OWJc79FKA5gM\u002BZ6DKPVu18XMHqmVgH/2LaZsPdwO2iLl22mz4Sc5ic5DdtATR2yhRpsjUTXDhUg5AJ7VvMOb\u002BomghJhD1oFnU1Imal9rZhYGka4xrkk7cpW1h\u002BRGBqEgTWN5p3Q5/1Uo420rNC3eQBRkdLL/J1EPMnQNrDmCdBN\u002Bmr241Y8rowJxdBcZue03ktknRXAPWNSYqRB8I8r2iNmlBHc"
+  "revision": 13,
+  "version": "734.12",
+  "sha256": "9dd01a012e8927b3bbae6e7a03c16e0945e2f8f703fd58f8fd15e5a12d51e17e",
+  "description": "Diagnose f\u00FCr OHA, Kool, Huhu und Vavoo. Getrennte Z\u00E4hler f\u00FCr API-Antwort, Vorauswahl, Hosterpr\u00FCfung und Zeit\u00FCberschreitung im Debug-Log. Suchregeln unver\u00E4ndert.",
+  "signature": "pccU3ePaLEiHOtsIfC5muzm5iDJmKWPga\u002BbzoH3FkbJwHXpmiew0/FEkCju2iYiQgmGC3LiGMrN8yn5GDPeDqqOI685sI56WH\u002BYFTWvKWmed5h5PFRd7ICAWHw3oZ34O92/AIpr5\u002BpNvKc7XzM0Olk6REQPj\u002BcYAbNlMRD0/98N8rlEdTBaiv/5OY5n6GDauyoOtfcsuGAo2E/c/YA32v6hmC6NecM69rGQ6iBHlP3grqA0j6foMighA7S1hczFZOP\u002Bzc2vuTG3zwHreV2QQHoTk5B9kGjY8n178Ec0NDfQHHC55CsGJO22hBXB7av7RDEyP1hFFux9WH1LRuiAx7GoXFoyMhDZr9\u002B8YJShjIhtji5XKtLLLqFq8d/CrcxVGAodwRD9aBBl1l5MHbe6puyb6fOoxme\u002BOZcf2j1g\u002BW6ZBayHDw3LqUvE2bQiOCweWEs5JLOH2xokq9WwtsFGlefyhq8VQqXEv51Qcma2CruKUWVonE5ue4XHqTeIZptAo"
 }
