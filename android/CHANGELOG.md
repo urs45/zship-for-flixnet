@@ -1,5 +1,8 @@
 # zShip Android – Update-Changelog
 
+## 734.16 – Revision 17
+- FlixiTV und Modulstand 734.15 mit 15 Sekunden Hosterpruefung. Identisch mit dem APK-Modulpaket 734.16.
+
 ## 734.15 – Revision 16
 - 15 Sekunden pro gemeinsamer Hosterprüfung für alle 28 teilnehmenden Scraper. H15-Diagnose für FireStream, Dr0pStream und DoodStream. Gesamtsuchlimit unverändert.
 

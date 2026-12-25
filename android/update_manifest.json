@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 16,
-  "version": "734.15",
-  "sha256": "7c3e72a7bc215f8e2801237c7223fe928efd92b3c7b8f733764ab5693a1eb53c",
-  "description": "15 Sekunden pro gemeinsamer Hosterpr\u00FCfung f\u00FCr alle 28 teilnehmenden Scraper. H15-Diagnose f\u00FCr FireStream, Dr0pStream und DoodStream. Gesamtsuchlimit unver\u00E4ndert.",
-  "signature": "qOp\u002BQevAgyopvvy7mQEG3iDuDFT5lZG0FZ6yi45f\u002BvyL7\u002BmY29k5jKiThSi8YzLW7XElFSMeOFQ5gz/xe5tOdkZ1mLueTFpQNM8EPgwbpaCy/2qaew5W86itul5Pv19tn9bdZTtKwef5PaPgCMwlQGheju1bHGIEzGpU7PXeP6broq/m3LEoQsizGbiGjEwK6RKmfb9k9pf5YcGXJeWUjUjiBs6lCoR2mxhxyGI\u002B0BUC/58IsXbPzpiDrEe6xu/Ok/enWHLopMSRoa/zNmcGP6eIaWqLhtnTR1ohfr6RE4Ar0mq08nfmJcDwy22DCu5FejWoJLaTFzB42G7QojXHPMd/Cbx4q5Yh9QoCpGJakqGQWr/1MVtevfMQPSSLG26pnbPyKBwE/VyKKz5HEeTUFlz6V6oXQyb9gFgcguiTB2RYX9mK\u002BDhwmt0axfOqQu\u002BTeuy6j\u002BCFK1a1EgYK73hZoQ2BfVoqkUlHbvLZGZbh\u002BWLm/J8v/voZ9eUuqI8Ehvq/"
+  "revision": 17,
+  "version": "734.16",
+  "sha256": "7cc2995a247d0ac1db7eb67dd3cddc79bb63a62fbffd5506b869bc6d4b9be7af",
+  "description": "FlixiTV und Modulstand 734.15 mit 15 Sekunden Hosterpruefung. Identisch mit dem APK-Modulpaket 734.16.",
+  "signature": "gKsdWyIsgZELNB4npsZfI6qvvqt0wgbchNRleXqea6tHNPZhSCal39XHpPpOa\u002BfnGciI4GR04Jfy7FCLEFL0PDHgQuUBb4KykYta1m6CBxO\u002BX19KM2jHzW6004/uDhcHoKshPjdats49beHbE\u002BEbv3u2kZeRC/Emgvk6vRIxDkpMfrrDm/G6NU7ZhjV9OOz6a1YzGjeSv97C0xGa/CVI48gwkOZssR89qngy64ba5Qrdr8\u002BWeM\u002BU9NsEMsYZgMHTxgx7ciytu1FNs86Mu/BnOTjcj\u002BhI6I2ma/\u002Bs0P4Mx2Q2Yle4XDZmVRdE2LTZAeqLLzFxH71hHuBkNCOKSzj8AA2/zxbs0pcvkmUoPBZCTwq1eBWIWXDP5X2eXSNEihjQCHMu5eS1TnV7e3UBk7dLKUqRqllGFkjTzw0Rpq3tNgrCWcvr/OQCNaiuDFGI9FuAbhnlEryAT/26\u002Be53uB7UtyGpyEWr/BGRJcGZy5axM\u002BHNqKtfc6aCgEdkN7FyBT4N"
 }
