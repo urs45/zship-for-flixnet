@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 11,
-  "version": "734.10",
-  "sha256": "106a5708b322b81a244fdc09ec9a65028ae084e4c69396b46300599500573f4f",
-  "description": "StreamCloud: zus\u00E4tzliches Player-Antwortformat. KinoGer: Suchformular und HTML-Fragmente. Diagnose f\u00FCr beide Anbieter mit HTTP-Fehlercodes.",
-  "signature": "sGZWKCu8vaf1a5udYwzxabOaxT2R64Jo7xBeGNAp48o6BmS5i31ffkoLuj\u002B/iUkOoGKYBG/Q/LyU//gUPTXgkqtQD6Qf\u002B3TKXOkaOS/nIzxcFrLPhi8uUAngUd2w62yvpsK7e7jRvDFnL9sikjohLinazkdfukseltIhw/aexkNTE6lkKsa7cJ26e\u002BCBSPinLpYxZpxUJ8buhYnMSZphD8MVg8BKu7xpu1GsgK\u002Bq3KTASoHj32HK7/ZCr/vW4xKUCFPr3xkY9y39Lvjnhcajz\u002Bq9iMa7we5KGy\u002BNd3lxzIM\u002BT5bnXENTJdqtmIp7ytaslPgtN07mhErPdbupfw5lKN1SJcQFVS0GKp0gjPvQBUteL/Dz\u002BYoXXI2R/3Lf9otetT5ngXwVDkWd4NUpTgcLnoiamAVQSUTPGUWw9X9Mcrl7BDnCvH0\u002BEiCZkh\u002BsXaHAIpJqTOe07yVZuWDLVbgkMikoHXoQ5r3Sf9RiL\u002BQXfUM0nk3j4MW4u9235\u002BZ/6wIs"
+  "revision": 12,
+  "version": "734.11",
+  "sha256": "a5b1370418598528725d3fc3e0e1a89560c5af6ec048a77cd0af3e7a0e0ed5b9",
+  "description": "KinoGer: Pr\u00FCfung des Hostnamens, AllVideo-Registrierung und Diagnose der Hoster-Auswahl. StreamCloud und \u00FCbrige Anbieter unver\u00E4ndert.",
+  "signature": "utZ2r6ZHYXXKiEUBizDo/yUyu2TODprG7hhvvj\u002BMsxDad7jv4irHAroI\u002B4Bcob92xPQZdBwTigdIbT/MS\u002BWQFFVKzg\u002BEypji0\u002Bklppn/bWjVnZWm6axh2yYzYvZZlHlbAqr5ggxoqFl5Ui7C05xbaqSDPgXU\u002B87NNP1r58cSvY1QZmtFEAOSEz9AGnEBkG3dNIf\u002BY6NQxZUHJ9CivnKNxpDdpOLraLrEf5NEHyKgVAKAlyzOrTWnNwuoNP4VwuktVmQo9Cj9pIeWRq5ag2BPQogCY6A0TjKjPqNc1OWJc79FKA5gM\u002BZ6DKPVu18XMHqmVgH/2LaZsPdwO2iLl22mz4Sc5ic5DdtATR2yhRpsjUTXDhUg5AJ7VvMOb\u002BomghJhD1oFnU1Imal9rZhYGka4xrkk7cpW1h\u002BRGBqEgTWN5p3Q5/1Uo420rNC3eQBRkdLL/J1EPMnQNrDmCdBN\u002Bmr241Y8rowJxdBcZue03ktknRXAPWNSYqRB8I8r2iNmlBHc"
 }
