@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 13,
-  "version": "734.12",
-  "sha256": "9dd01a012e8927b3bbae6e7a03c16e0945e2f8f703fd58f8fd15e5a12d51e17e",
-  "description": "Diagnose f\u00FCr OHA, Kool, Huhu und Vavoo. Getrennte Z\u00E4hler f\u00FCr API-Antwort, Vorauswahl, Hosterpr\u00FCfung und Zeit\u00FCberschreitung im Debug-Log. Suchregeln unver\u00E4ndert.",
-  "signature": "pccU3ePaLEiHOtsIfC5muzm5iDJmKWPga\u002BbzoH3FkbJwHXpmiew0/FEkCju2iYiQgmGC3LiGMrN8yn5GDPeDqqOI685sI56WH\u002BYFTWvKWmed5h5PFRd7ICAWHw3oZ34O92/AIpr5\u002BpNvKc7XzM0Olk6REQPj\u002BcYAbNlMRD0/98N8rlEdTBaiv/5OY5n6GDauyoOtfcsuGAo2E/c/YA32v6hmC6NecM69rGQ6iBHlP3grqA0j6foMighA7S1hczFZOP\u002Bzc2vuTG3zwHreV2QQHoTk5B9kGjY8n178Ec0NDfQHHC55CsGJO22hBXB7av7RDEyP1hFFux9WH1LRuiAx7GoXFoyMhDZr9\u002B8YJShjIhtji5XKtLLLqFq8d/CrcxVGAodwRD9aBBl1l5MHbe6puyb6fOoxme\u002BOZcf2j1g\u002BW6ZBayHDw3LqUvE2bQiOCweWEs5JLOH2xokq9WwtsFGlefyhq8VQqXEv51Qcma2CruKUWVonE5ue4XHqTeIZptAo"
+  "revision": 14,
+  "version": "734.13",
+  "sha256": "56e3e83315d7a54dd4fcb315057f5d7c998704f1072f428fd62f9cdfcf0bd6a3",
+  "description": "Testupdate f\u00FCr OHA, Kool, Huhu und Vavoo. 15 Sekunden Wartezeit je Hosterpr\u00FCfung, Diagnose A13. Gesamtsuchlimit und \u00FCbrige Provider unver\u00E4ndert.",
+  "signature": "ocbqdgB1EAI9w/nXs3c4qVlZr4Ew8SAUbdu9Y5cpIPEwDcviXzpfCox\u002BSWTwv0jUSIB\u002BhQhZuRBYH7lkW1Vm\u002BNGlaeOE4FdtF4fpmgE5VeZyGuyg8vNRR\u002BvST6F5f1oR7luoXWQmkKPe0RHEsPaJUloTOv0fFnnUyxJmA2ruIP9wvFHRxUW88rZlvn8biY8T6is43AtYjsWCAJ8egA3Vw\u002B5jT37o/6\u002BVkasrOaY92cMX2zWeCAlVGoICdtq9PrhBogzQ3yQJT382c1qomtmSHwXJsQHQRk\u002BnhGCW2TKZmPFv6qj31rrOT3TxyBCEdJEdmAFt2IlCdyKnOzmF\u002BcRT9YIWXqb2YsZM0E9h6/ARew8EMGtZVhe4iV61Y\u002BW8PeJ9NXmRYm5IWJqms3kRQbF4/qK3fYYmfixI/4u9FVcaMTdBMA4KhmQu/JlO5O7YLjwupLkUoJEVE7fjA8XO1ThfFeOi8F4wGB11P2LYyBNiTFeg/ZhdQbWYbhn\u002Bb66fENhq"
 }

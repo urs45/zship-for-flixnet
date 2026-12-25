@@ -1,7 +1,7 @@
 # zShip Android – Update-Changelog
 
-## 734.12 – Revision 13
-- Diagnose für OHA, Kool, Huhu und Vavoo. Getrennte Zähler für API-Antwort, Vorauswahl, Hosterprüfung und Zeitüberschreitung im Debug-Log. Suchregeln unverändert.
+## 734.13 – Revision 14
+- Testupdate für OHA, Kool, Huhu und Vavoo. 15 Sekunden Wartezeit je Hosterprüfung, Diagnose A13. Gesamtsuchlimit und übrige Provider unverändert.
 
 ## 582.1 – Revision 1
 - Referenz: Build #582, Commit 859955b536a97a3a15cbc1c769827c17d79c6b81.
