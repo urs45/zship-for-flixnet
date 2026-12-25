@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 10,
-  "version": "734.9",
-  "sha256": "534d988a10ec392a493fd87abd4ca2cb697ceec6d243f72d3f3d6b7159160364",
-  "description": "Testupdate f\u00FCr KKiste, MeineCloud, StreamCloud, KinoX und KinoGer. Enth\u00E4lt weiterhin die Maloney-Korrekturen aus 734.8.",
-  "signature": "ZThhbt5jHjU5JpjGuDjdpGqCmd6Ejc6bbF5GEnAc4jxK7Ve6cQ28ihTkAsfUnnoYxlQc\u002B3ZHVubcRcwHUtUy2YOenT9HRDVMNVMot4HuuQutAhBjSy9Kryee5g195y\u002BJ7ZkOEXkhcSIo03Yyb/UDSFxyjiEcMwlxhXij\u002BRQYyLjoN6puM\u002BVqtjUlvmcqXp1SpeXIcovxXifh1d6o9VewXAybXblEgc341zWf7VxASA9zMWQmpTygMuByTphfXt5DBEJrRr\u002BFVdhLYhg1w6ytij1QMEJI/RHfNPQMa2NCe5bfgonvGVqkjij19MRnwKMIXh/H2\u002B8XALJa/uKvM84fgFAqgm\u002ByAzyQjUGFfrwaop21W3ehRm5JmcAANCaDrY1IIUmFzDIEDTzdj/oqVUg5iESe6lDTM7R5V84XtLSxFvg8L0u\u002BSUEUirDVfV3f71TYv1sjG/FzgG4p48ZHh1PHuq2Bf1MhBGozRvz3ND39qMC9nqzGjNto7wgjH7eopDFe"
+  "revision": 11,
+  "version": "734.10",
+  "sha256": "106a5708b322b81a244fdc09ec9a65028ae084e4c69396b46300599500573f4f",
+  "description": "StreamCloud: zus\u00E4tzliches Player-Antwortformat. KinoGer: Suchformular und HTML-Fragmente. Diagnose f\u00FCr beide Anbieter mit HTTP-Fehlercodes.",
+  "signature": "sGZWKCu8vaf1a5udYwzxabOaxT2R64Jo7xBeGNAp48o6BmS5i31ffkoLuj\u002B/iUkOoGKYBG/Q/LyU//gUPTXgkqtQD6Qf\u002B3TKXOkaOS/nIzxcFrLPhi8uUAngUd2w62yvpsK7e7jRvDFnL9sikjohLinazkdfukseltIhw/aexkNTE6lkKsa7cJ26e\u002BCBSPinLpYxZpxUJ8buhYnMSZphD8MVg8BKu7xpu1GsgK\u002Bq3KTASoHj32HK7/ZCr/vW4xKUCFPr3xkY9y39Lvjnhcajz\u002Bq9iMa7we5KGy\u002BNd3lxzIM\u002BT5bnXENTJdqtmIp7ytaslPgtN07mhErPdbupfw5lKN1SJcQFVS0GKp0gjPvQBUteL/Dz\u002BYoXXI2R/3Lf9otetT5ngXwVDkWd4NUpTgcLnoiamAVQSUTPGUWw9X9Mcrl7BDnCvH0\u002BEiCZkh\u002BsXaHAIpJqTOe07yVZuWDLVbgkMikoHXoQ5r3Sf9RiL\u002BQXfUM0nk3j4MW4u9235\u002BZ/6wIs"
 }
