@@ -1,7 +1,46 @@
 # zShip Android – Update-Changelog
 
+## 734.15 – Revision 16
+- 15 Sekunden pro gemeinsamer Hosterprüfung für alle 28 teilnehmenden Scraper. H15-Diagnose für FireStream, Dr0pStream und DoodStream. Gesamtsuchlimit unverändert.
+
 ## 734.14 – Revision 15
 - OHA, Kool, Huhu und Vavoo warten je Hosterprüfung bis zu 15 Sekunden. Nach Zeitüberschreitung entfällt das zusätzliche Warten auf den Netzwerkaufruf. Gesamtsuchlimit unverändert. Diagnose A14.
+
+## 734.13 – Revision 14
+- Testupdate für OHA, Kool, Huhu und Vavoo. 15 Sekunden Wartezeit je Hosterprüfung, Diagnose A13. Gesamtsuchlimit und übrige Provider unverändert.
+
+## 734.12 – Revision 13
+- Diagnose für OHA, Kool, Huhu und Vavoo. Getrennte Zähler für API-Antwort, Vorauswahl, Hosterprüfung und Zeitüberschreitung im Debug-Log. Suchregeln unverändert.
+
+## 734.11 – Revision 12
+- KinoGer: Prüfung des Hostnamens, AllVideo-Registrierung und Diagnose der Hoster-Auswahl. StreamCloud und übrige Anbieter unverändert.x§
+
+## 734.10 – Revision 11
+- StreamCloud: zusätzliches Player-Antwortformat. KinoGer: Suchformular und HTML-Fragmente. Diagnose für beide Anbieter mit HTTP-Fehlercodes.
+
+## 734.9 – Revision 10
+- Testupdate für KKiste, MeineCloud, StreamCloud, KinoX und KinoGer. Enthält weiterhin die Maloney-Korrekturen aus 734.8.
+
+## 734.8 – Revision 9
+- Play Suisse: separat als Film katalogisierte Serienepisoden anhand von eindeutigem Serien- und Episodentitel finden (z. B. Maloney). SRF Play und übrige Module unverändert.
+
+## 734.7 – Revision 8
+- SRF Play / Play Suisse: neue Maloney-Episoden 16–19, sicherer TMDb-Episodentitel-Fallback bei abweichender Nummerierung.
+
+## 734.6 – Revision 7
+- Analyse-Update: Debug-Zähler und HTTP-Status der bestehenden KKiste-, MeineCloud- und Streamcloud-Aufrufe. Keine Änderung der Such- und Wiedergabelogik, keine zusätzlichen Anfragen.
+
+## 734.5 – Revision 6
+- KKiste, MeineCloud, Streamcloud: Android-Aufrufvertrag, Eingabevalidierung, Zustandsreset, Fehlerdiagnose. Keine neue Wiedergabeschnittstelle.
+
+## 734.4 – Revision 5
+- Kellerkino: gezielte HTML-Strukturdiagnose der Detailantwort. Such- und Wiedergabelogik unverändert.
+
+## 734.3 – Revision 4
+- Kellerkino-Diagnose erweitert: Abrufe, HTML-Erkennung, Filter und Fehlerklassen im Debug-Log. Suchlogik unverändert.
+
+## 734.2 – Revision 3
+- Kellerkino, MegaKino Scraper update und neuer FilmFrei24 Scraper ergänzt.
 
 ## 582.1 – Revision 1
 - Referenz: Build #582, Commit 859955b536a97a3a15cbc1c769827c17d79c6b81.
