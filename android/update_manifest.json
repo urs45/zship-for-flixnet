@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 9,
-  "version": "734.8",
-  "sha256": "b8d3b60caf37d3fba3ffadd8c39bed3dead82d5c69e23b9e1770b856d9dddf3c",
-  "description": "Play Suisse: separat als Film katalogisierte Serienepisoden anhand von eindeutigem Serien- und Episodentitel finden (z. B. Maloney). SRF Play und \u00FCbrige Module unver\u00E4ndert.",
-  "signature": "TL\u002B8s/Ay\u002Bxl\u002BjHAo1DoKvCgxb1hdwq18wD3TIW7RdB9FEvb1ZZRkPTeYFcfTzUltO/kydQuJzB2q8IwwKTB3SldsKaBpa2uYkFxQuf/pguzX6jr096MQ7mlydsr2uSp4gchlhuTYmD0dtMOxOdgPO86Ib8ioE7g00Wfa5jjybEsJgHitFMyRz6cJD1syS7dYs23xhiDC2ffsBEL1Tw2jQ7nSTa9\u002Bb4okTmmR3gdsQvu\u002BQvg44K9pClfnn2Q3VL/aa6puWutMxK7K96a3nQj\u002Bow5730qvFc24v0ceOvmJ9K08TiwHWvzUIFSGU5AEAS/XAkfwXg5PSWmfU7GSvKaDwcaQPbmBAovm1HGKIGcDo9PsuY\u002BIWNTJxcHII3CQVIm8p6v/Jy5cS96GR1ANioGOfJ7MnsF8XP8iTIHxKH94\u002Bn9Ipyd00svyrNC2S5IkOZciC8NXbic3aH4Q2Za5Crg2tvJz1o91SsISrH3owVare6AGq94GHWlKiHsgsWou4TbV"
+  "revision": 10,
+  "version": "734.9",
+  "sha256": "534d988a10ec392a493fd87abd4ca2cb697ceec6d243f72d3f3d6b7159160364",
+  "description": "Testupdate f\u00FCr KKiste, MeineCloud, StreamCloud, KinoX und KinoGer. Enth\u00E4lt weiterhin die Maloney-Korrekturen aus 734.8.",
+  "signature": "ZThhbt5jHjU5JpjGuDjdpGqCmd6Ejc6bbF5GEnAc4jxK7Ve6cQ28ihTkAsfUnnoYxlQc\u002B3ZHVubcRcwHUtUy2YOenT9HRDVMNVMot4HuuQutAhBjSy9Kryee5g195y\u002BJ7ZkOEXkhcSIo03Yyb/UDSFxyjiEcMwlxhXij\u002BRQYyLjoN6puM\u002BVqtjUlvmcqXp1SpeXIcovxXifh1d6o9VewXAybXblEgc341zWf7VxASA9zMWQmpTygMuByTphfXt5DBEJrRr\u002BFVdhLYhg1w6ytij1QMEJI/RHfNPQMa2NCe5bfgonvGVqkjij19MRnwKMIXh/H2\u002B8XALJa/uKvM84fgFAqgm\u002ByAzyQjUGFfrwaop21W3ehRm5JmcAANCaDrY1IIUmFzDIEDTzdj/oqVUg5iESe6lDTM7R5V84XtLSxFvg8L0u\u002BSUEUirDVfV3f71TYv1sjG/FzgG4p48ZHh1PHuq2Bf1MhBGozRvz3ND39qMC9nqzGjNto7wgjH7eopDFe"
 }
