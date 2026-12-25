@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 7,
-  "version": "734.6",
-  "sha256": "94d5225f824d274c451346169fd6965b8b074e3cdd887f6cd914c0576584b122",
-  "description": "Analyse-Update: Debug-Z\u00E4hler und HTTP-Status der bestehenden KKiste-, MeineCloud- und Streamcloud-Aufrufe. Keine \u00C4nderung der Such- und Wiedergabelogik, keine zus\u00E4tzlichen Anfragen.",
-  "signature": "eB7Al/jVD34gF1aRBnK/jhxRbZxFnlKy\u002BrxGQ28jZpCG\u002BPv2EfC6evLDrWiWnL2uh1m0Dekr9Pykv9yOyBHq4E5ioF8zJoVC0ZF98Ym2lzoEbBqHPeUKPOQHe/hEeY7NFJzWHhs829w8cdNIE\u002BrXya5Bw\u002BsLbRDanvDdb0sXMRWd3Q9mjwle6Nv/Fo1cf0Hc1eGBYAvlBhf11XczIOI9Ng6ENEmgh9cND2B7cstoqL0CaMZvbgz8dcJfMuV6qvNfPalhhK2PYTZZcP\u002Be8vi5iVZ5eEKHKB3YxZKA5WJihZz\u002BY0Dg7\u002BkaeIlLXJc6tdL2n8YO7vaNSANz830xwXKJVJeKDhHazgmtN8jBsibgx6UZJty1SDjq04ecXUfnNcnQP0IO0V4aFqGhwfqsVwupNaR4fcMO8BLS4baOxRN8z5Nu3FGY9BpPYIqgDLNbdlExwRp8Cl/qvN9OqplOeGJnvQCOiIQHdF/ys663NC93rlCi4Ykf1oGildBD0ar7voGY"
+  "revision": 8,
+  "version": "734.7",
+  "sha256": "f63ba79ae6f2c38c6f495032f7ff68bcb7ddc44a544dacbf2fde7fbb6b8fbaba",
+  "description": "SRF Play / Play Suisse: neue Maloney-Episoden 16\u201319, sicherer TMDb-Episodentitel-Fallback bei abweichender Nummerierung.",
+  "signature": "NcU5IhuQfiW\u002BxnS\u002Bt897ebu0P6bnRanmQYgYmCTGUqLeVKSKrgrvFattSGhAlP4mxdyGLjeRo2o4cvQDua2bsgxx6cQAsFgIdnhJf09pn\u002BiGGsR3iVmAZTF\u002BLKiUiTZ5L3IfO0W3ANlci240n/p\u002B5jPlW9tx1f9MsbL/WUcumTUutFl2lN16dNT1t3GuKAAzBiczg4kIyTQ32GqQ6u6Eb8cSyKKWTkz9KKRpEY\u002BuQ/SAjzCjmt6FuOMIDZ0ynKj9fd9MB1j3cqQLrw/iRTSMx5TtxrrFYuanllbSEOsQEZPqP2vninpL6EKkNZwQycFDWnk/AFQ3nR3lfEvaUzqAQjSsKEzOFyJgM8g8HaUFjgp260tKYubWiyIfB\u002BH6hllraeBZdtgcSISJzPJUuB1tj/KeswAZrRaj\u002BrZ2l2uJJ5OfrlW5dXx2BfaoR7FMbpaR0zWVfDm5BsViUjj1RppyJWRbNZnZxphgTI4m18NzjUhXAw699aqBA7d1RGjVVkCM"
 }

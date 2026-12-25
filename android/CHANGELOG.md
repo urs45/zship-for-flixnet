@@ -1,7 +1,7 @@
 # zShip Android – Update-Changelog
 
-## 734.6 – Revision 7
-- Analyse-Update: Debug-Zähler und HTTP-Status der bestehenden KKiste-, MeineCloud- und Streamcloud-Aufrufe. Keine Änderung der Such- und Wiedergabelogik, keine zusätzlichen Anfragen.
+## 734.7 – Revision 8
+- SRF Play / Play Suisse: neue Maloney-Episoden 16–19, sicherer TMDb-Episodentitel-Fallback bei abweichender Nummerierung.
 
 ## 582.1 – Revision 1
 - Referenz: Build #582, Commit 859955b536a97a3a15cbc1c769827c17d79c6b81.
