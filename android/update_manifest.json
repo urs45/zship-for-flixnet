@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 14,
-  "version": "734.13",
-  "sha256": "56e3e83315d7a54dd4fcb315057f5d7c998704f1072f428fd62f9cdfcf0bd6a3",
-  "description": "Testupdate f\u00FCr OHA, Kool, Huhu und Vavoo. 15 Sekunden Wartezeit je Hosterpr\u00FCfung, Diagnose A13. Gesamtsuchlimit und \u00FCbrige Provider unver\u00E4ndert.",
-  "signature": "ocbqdgB1EAI9w/nXs3c4qVlZr4Ew8SAUbdu9Y5cpIPEwDcviXzpfCox\u002BSWTwv0jUSIB\u002BhQhZuRBYH7lkW1Vm\u002BNGlaeOE4FdtF4fpmgE5VeZyGuyg8vNRR\u002BvST6F5f1oR7luoXWQmkKPe0RHEsPaJUloTOv0fFnnUyxJmA2ruIP9wvFHRxUW88rZlvn8biY8T6is43AtYjsWCAJ8egA3Vw\u002B5jT37o/6\u002BVkasrOaY92cMX2zWeCAlVGoICdtq9PrhBogzQ3yQJT382c1qomtmSHwXJsQHQRk\u002BnhGCW2TKZmPFv6qj31rrOT3TxyBCEdJEdmAFt2IlCdyKnOzmF\u002BcRT9YIWXqb2YsZM0E9h6/ARew8EMGtZVhe4iV61Y\u002BW8PeJ9NXmRYm5IWJqms3kRQbF4/qK3fYYmfixI/4u9FVcaMTdBMA4KhmQu/JlO5O7YLjwupLkUoJEVE7fjA8XO1ThfFeOi8F4wGB11P2LYyBNiTFeg/ZhdQbWYbhn\u002Bb66fENhq"
+  "revision": 15,
+  "version": "734.14",
+  "sha256": "8ba99c7509850f942e371c8cba4c0cec1117c816b7dfaea479a9fe28ccc7e655",
+  "description": "OHA, Kool, Huhu und Vavoo warten je Hosterpr\u00FCfung bis zu 15 Sekunden. Nach Zeit\u00FCberschreitung entf\u00E4llt das zus\u00E4tzliche Warten auf den Netzwerkaufruf. Gesamtsuchlimit unver\u00E4ndert. Diagnose A14.",
+  "signature": "Sr7xL0JQHH4GsoD\u002B2W/9lLDDwaSFNB7BVI\u002BV87Xs4/j/syC/47dVkLSJ0kpdgJsO4UWWJlo3W9yRoxzuuyugulNnMW4J8befKByxpCMGpp5uGtnS6btOwj7KZNRBh7cXpHu2tKpKKaxP9QBLKNO0KFlld7aUPklzw8ejFm5TQ1gyXeOyNbb3Zmu6t7eCjgCY9GFTnEb323MbuCNsh1E\u002BPn2u\u002BNMGiVQs\u002BTDtK7xheltNIIIl4Rq3OaXYj08ipl8KQuAfbCWhlif24m8YlLUPTZ6XZ8Z3V9ZSbhynDVKbc1jHrpfDqgaaP6pA6JRvti0NotA1w4CqTvpFzvPLxGTtFTg3RmOr5Az9IseRz9aW2CJU3qU1fcZ6sXcVUGbQZOGFhVITkwergH9MwSZ6sVHT1aFlAFDnVJ1DkLDKD39UZWIDgezQ2dG9WW\u002B9iz89TDdTNzWOOHUSZpxxAUhiv8a/u7H\u002Bbznoepe\u002BfsZPzsDa/p3ogdx3\u002BwegiPNTXEuEYcbH"
 }
