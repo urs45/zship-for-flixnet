@@ -1,5 +1,8 @@
 # zShip Android – Update-Changelog
 
+## 734.18 – Revision 19
+- Huhu: Vorhandene TMDb-ID verwenden, sonst IMDb über TMDb zuordnen und bei Bedarf Trakt abfragen. Basis APK #746.
+
 ## 734.17 – Revision 18
 - FlixiTV: HTTPS-Weiterleitungen bei Suche und Detailseiten, Hubu-Unterstuetzung und Diagnose. Identisch mit APK-Modulstand 734.17.
 
