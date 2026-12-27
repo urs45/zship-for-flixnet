@@ -63,14 +63,14 @@
       "path": "plugin://plugin.video.themoviedb.helper/?first_air_date.gte=T-548&first_air_date.lte=T-0&info=discover&sort_by=first_air_date.desc&tmdb_id=None&tmdb_type=tv&watch_region=CH&with_genres=10759%20%2f%2035%20%2f%2080%20%2f%2018%20%2f%209648%20%2f%2010765%20%2f%2010766%20%2f%2010768%20%2f%2037&with_id=True&with_original_language=en%7cde&with_separator=OR&with_watch_providers=119%20%2f%208%20%2f%20337%20%2f%20150%20%2f%20210%20%2f%20691%20%2f%20130%20%2f%20350%20%2f%20622%20%2f%20537%20%2f%20531&without_genres=16%20%2f%2099%20%2f%2010762%20%2f%2010763%20%2f%2010764%20%2f%2010767"
     },
     {
+      "name": "Populärste Serien",
+      "icon": "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/addons/plugin.video.themoviedb.helper//resources/icons/themoviedb/default.png",
+      "path": "plugin://plugin.video.themoviedb.helper/?first_air_date.gte=T-548&first_air_date.lte=T%2b0&info=discover&sort_by=popularity.desc&tmdb_id=None&tmdb_type=tv&watch_region=DE&with_genres=10759%20%2f%2016%20%2f%2035%20%2f%2080%20%2f%2099%20%2f%2018%20%2f%2010751%20%2f%2010762%20%2f%209648%20%2f%2010763%20%2f%2010764%20%2f%2010765%20%2f%2010766%20%2f%2010767%20%2f%2010768%20%2f%2037&with_id=True&with_original_language=en%7cde&with_separator=OR&with_watch_providers=8%20%2f%209%20%2f%20337%20%2f%20350%20%2f%20531%20%2f%202%20%2f%2029%20%2f%2010%20%2f%202100%20%2f%202285%20%2f%20582%20%2f%201853&without_genres=16%20%2f%2099%20%2f%2010762%20%2f%2010763%20%2f%2010764%20%2f%2010767"
+    },
+    {
       "name": "Alle Serien Neuheiten",
       "icon": "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/addons/plugin.video.themoviedb.helper//resources/icons/themoviedb/default.png",
       "path": "plugin://plugin.video.themoviedb.helper/?first_air_date.gte=T-548&first_air_date.lte=T%2b0&info=discover&sort_by=first_air_date.desc&tmdb_id=None&tmdb_type=tv&watch_region=DE&with_genres=10759%20%2f%2016%20%2f%2035%20%2f%2080%20%2f%2099%20%2f%2018%20%2f%2010751%20%2f%2010762%20%2f%209648%20%2f%2010763%20%2f%2010764%20%2f%2010765%20%2f%2010766%20%2f%2010767%20%2f%2010768%20%2f%2037&with_id=True&with_original_language=en%7cde&with_separator=OR&with_watch_providers=8%20%2f%209%20%2f%20337%20%2f%20350%20%2f%20531%20%2f%202%20%2f%2029%20%2f%2010%20%2f%202100%20%2f%202285%20%2f%20582%20%2f%201853&without_genres=16%20%2f%2099%20%2f%2010762%20%2f%2010763%20%2f%2010764%20%2f%2010767"
-    },
-    {
-      "name": "Popul\u00e4rste Serien",
-      "icon": "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/addons/plugin.video.themoviedb.helper//resources/icons/themoviedb/default.png",
-      "path": "plugin://plugin.video.themoviedb.helper/?first_air_date.gte=T-548&first_air_date.lte=T%2b0&info=discover&sort_by=popularity.desc&tmdb_id=None&tmdb_type=tv&watch_region=DE&with_genres=10759%20%2f%2016%20%2f%2035%20%2f%2080%20%2f%2099%20%2f%2018%20%2f%2010751%20%2f%2010762%20%2f%209648%20%2f%2010763%20%2f%2010764%20%2f%2010765%20%2f%2010766%20%2f%2010767%20%2f%2010768%20%2f%2037&with_id=True&with_original_language=en%7cde&with_separator=OR&with_watch_providers=8%20%2f%209%20%2f%20337%20%2f%20350%20%2f%20531%20%2f%202%20%2f%2029%20%2f%2010%20%2f%202100%20%2f%202285%20%2f%20582%20%2f%201853&without_genres=16%20%2f%2099%20%2f%2010762%20%2f%2010763%20%2f%2010764%20%2f%2010767"
     }
   ]
 }
