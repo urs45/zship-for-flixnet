@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 22,
-  "version": "734.21",
-  "sha256": "1a1c14095c932be8b77aacf30171be967bf5af5d042e0b9bed4b93eafb53e225",
-  "description": "Movie2K gibt Treffer fr\u00FCher zur\u00FCck und wiederholt leere Filmabfragen einmal ohne Jahresfilter. KinoKing pr\u00FCft Kurztitel, Kartenjahr und Serverlisten. Movie2K2 unterscheidet Verbindungsfehler bei Suche und Detailabruf. Basis 734.20.",
-  "signature": "kaBGWbSJtiHV65APF5JyxvLGInmrn\u002ByfLbKHhZ0fzFVRGLvpG/2RlZfxYdkG/JMFfUpopZ0dmBxSUWgZHHo8kIA7qT0LfJYK7Fnm0GVPPQiCQCAFTt9MfFssoupQIZrvYeOuwADHtcZrhWAu6eTz7bhEIkQr/UcGRjQ9Pq84J0dW7RcFOqCn/yUR5p8Ax7mcRIHH2dNW8Bwi/uTdIno1ufBNLedJNHiHCogJsfXo8tuDxW9sOpaXtni3y8ixje1uoN45KXhvdQr1I1HqJ2NC8PmUrPNnVarp6Weq6etyR\u002B9oc4gWUy1C\u002BeCqUpt32Iz07rv1Rq4DLrvPDN3BXXxbIYUOQD1q9pRmlohWuYGVyjjjvS9aLfVmY2FTZVqn6bELU5NUcDJOkEGCEsAa\u002BPKXz0khK/9fFqcGPlBV3PYAs5E7T6WFOLpfVNC4u4TMmpe0\u002B1hEB3WbzrWl9bliIiunYTEE1pH9rAPgTz\u002BXDRSu5vvAvy9JWV\u002B795h\u002B9kJwOgnl"
+  "revision": 23,
+  "version": "734.22",
+  "sha256": "cb822f5a986559f7b966454ce0dbde0e29804ed0ca9fb22b8e0ce59f63b74b63",
+  "description": "Movie2K: zus\u00E4tzliche Titel- und Staffelvarianten. KinoKing: erweiterter Titelvergleich mit Identit\u00E4tspr\u00FCfung und bis zu zwei Kandidatentiteln im Debug-Log. Movie2K2: genauere Netzwerkdiagnose. Basis 734.21.",
+  "signature": "d/UTaur199O9dghMr9NF0QILOw1lfRCIxjbvYWA/gA1leip5iHO4CUKVzzcypYX7WWJXnONWnGxDmX9CNHthEWQGrdSEb9d/aadX4B\u002Bsad3dj6KAl4zuTKoJ561\u002BMblzkG3FD7jWpalZ\u002B3S0RgoDeeOysPkYfVrS8hNOtL8D\u002Bq9m6\u002B/M4lE8MIV\u002BOOcKXV2i0X1TeaCWkLDJWMDDkXkXSy9KzMwLjncOT7PwjSTyiFQE1BBAtMpy7prGs7hyKkUi8aQp2dLy6QZIwgRJofpNUdwJ8uNSH6PPHWLc8S6ma1qaoQwGMFJO5IUdxBkWju5GNaUMPSDkjjbf\u002BSwj0z5449OmHJ\u002BXXZZ/OFXpcI4lq\u002BDLLz4QVZbSuZh0POq59fYw30dx9qXO1zIH8HxB6khA4zKL16NRxegwnCjuFDbCyC4wDl5/slbUIM680BIpMugX4wTQHXaO3jIw9m1CY4UgK/Hj63ZhrczBoi4VR8rL8nEjKVqVShTDH2644t8kEnx1"
 }

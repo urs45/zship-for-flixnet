@@ -1,5 +1,8 @@
 # zShip Android – Update-Changelog
 
+## 734.22 – Revision 23
+- Movie2K: zusätzliche Titel- und Staffelvarianten. KinoKing: erweiterter Titelvergleich mit Identitätsprüfung und bis zu zwei Kandidatentiteln im Debug-Log. Movie2K2: genauere Netzwerkdiagnose. Basis 734.21.
+
 ## 734.21 – Revision 22
 - Movie2K gibt Treffer früher zurück und wiederholt leere Filmabfragen einmal ohne Jahresfilter. KinoKing prüft Kurztitel, Kartenjahr und Serverlisten. Movie2K2 unterscheidet Verbindungsfehler bei Suche und Detailabruf. Basis 734.20.
 
