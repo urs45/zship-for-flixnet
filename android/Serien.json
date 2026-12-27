@@ -33,7 +33,7 @@
       "path": "plugin://plugin.video.themoviedb.helper/?first_air_date.gte=T-7300&first_air_date.lte=T-0&info=discover&sort_by=first_air_date.desc&tmdb_id=None&tmdb_type=tv&watch_region=CH&with_genres=10759%20%2f%2035%20%2f%2080%20%2f%2018%20%2f%2010751%20%2f%209648%20%2f%2010765%20%2f%2010766%20%2f%2010768%20%2f%2037&with_id=True&with_original_language=en%7cfr%7cde%7cit&with_separator=OR&with_watch_providers=130"
     },
     {
-      "name": "Blue",
+      "name": "Blue TV",
       "icon": "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/addons/plugin.video.themoviedb.helper//resources/icons/themoviedb/default.png",
       "path": "plugin://plugin.video.themoviedb.helper/?first_air_date.gte=T-3650&first_air_date.lte=T-0&info=discover&sort_by=first_air_date.desc&tmdb_id=None&tmdb_type=tv&watch_region=CH&with_genres=10759%20%2f%2035%20%2f%2080%20%2f%2018%20%2f%2010751%20%2f%209648%20%2f%2010765%20%2f%2010766%20%2f%2010768%20%2f%2037&with_id=True&with_original_language=en%7cfr%7cde%7cit&with_separator=OR&with_watch_providers=150"
     },
