@@ -1,5 +1,8 @@
 # zShip Android – Update-Changelog
 
+## 734.19 – Revision 20
+- Einschalten und Movie2K2 nur für Filme. Movie2K und Movie2K2 prüfen Titel und Jahr. Movie2K prüft Staffel und Episode exakt. Basis 734.18 / Release 1.1.5.
+
 ## 734.18 – Revision 19
 - Huhu: Vorhandene TMDb-ID verwenden, sonst IMDb über TMDb zuordnen und bei Bedarf Trakt abfragen. Basis APK #746.
 

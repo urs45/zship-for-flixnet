@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 19,
-  "version": "734.18",
-  "sha256": "1193263802f10725d9d0ec81c6a968f244be085f6c93aed3444138a3e432d474",
-  "description": "Huhu: Vorhandene TMDb-ID verwenden, sonst IMDb \u00FCber TMDb zuordnen und bei Bedarf Trakt abfragen. Basis APK #746.",
-  "signature": "bsoe5I2a0pRqcmG\u002BCM4LlMzvJVllzqZmU3fc0u2EQPIuDz88hKt0W3kSEdRtHG0ECsVFvJshKtgHJuKFAAzSUhqpglaSTfxzDVPVAjyXclstmgsnohQsL6wv9wAPz7JVpnhjIyPom\u002BGWt87I9kE0KrUwX0xlno5WPqbg/W023v\u002B8ZbPY4E/Z9jd42d1JnsXrv735YDyFacKQjwu0zzFy7GWJzEiSWFxeDlKjiHD1dpW9lkm7qb05/koPpPxMJQiJOLkk6Faa2uGUWVU65EtwehJD3qvvTzvsjn7TV4f9Hn8iAWvbosBaoWDhxmAVODgyFjyUHBEL6IWlj29KCgFCgFlFv1bCB\u002BIMeCHw97LsNO6PHNGCxWQ8OyNTMASztGvz7fl2kKwPizCJAKRMRgcv\u002Br0NGHjkz45X8C82374gcegNjEgwMynr6aY0AU2mYOYTDrukXerrt1D78TH1V43Wg1O8cFJC9KbzhpAKS3/nC6PIJE8A7m4d26sRvWxGdVdh"
+  "revision": 20,
+  "version": "734.19",
+  "sha256": "19e069d49c6596e768fb6e51f3456979b7ec92c864668f62da65744cdf9ec3a9",
+  "description": "Einschalten und Movie2K2 nur f\u00FCr Filme. Movie2K und Movie2K2 pr\u00FCfen Titel und Jahr. Movie2K pr\u00FCft Staffel und Episode exakt. Basis 734.18 / Release 1.1.5.",
+  "signature": "VzwmSznWMfuGUnlSfKmutula5QMuD4ZNUur/jzSTUx9hRpZ/50Z/xrisDKBVOHdTHgXJ41fYdvt6nN/eDDMFBQki2v/vrpb6ZUjJ83qtc0g7BMbb6S6d6b4/NhHmouuV5WBeYOEi4O4k7NEEMZLarjFyFCAqRSzDxVocktnaNVMfjDS3CmeC821J2izNsgS6mxvVhGz84Jf1gRPPhZ0I\u002B2bmCSt8TybRtRo1bdmxHL5\u002Bd5uHMyDfo51TjPE3NQhW3pX7Jb1YicGK0l1ZKXNBbgcwaOrilRbzyTtUsGat2pJqFf/DOEigAablk57iXDBdnSGNs4zzFREEgUtTloxAhpVprAo8EhpVGx3steUUTFCFfGJ6YNWjUKLPb/wLo/aVVYPxXO0jHLRgl\u002BeUaxSGvONC1iyTA2hqjke0sNcfREDaC54cIMXcaTO4iUMXp3QK2KOLe9rsBJefED8Xcu4Og9YSCyIuy8\u002B2Ytx3YBqQNTHMcUQbQQrKIFyArv6dG5YP"
 }
