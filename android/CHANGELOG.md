@@ -1,5 +1,8 @@
 # zShip Android – Update-Changelog
 
+## 734.20 – Revision 21
+- Movie2K: JSON-Suche und Episodenprüfung. Movie2K2: Filmdatenprüfung. Beide mit Diagnose. Netzkino: GraphQL und Katalogsuche. Filmo: Titelsuche. KinoKing: Karten und Serverlisten. HDFilme: doppelte Aufrufe reduziert. Basis 734.19.
+
 ## 734.19 – Revision 20
 - Einschalten und Movie2K2 nur für Filme. Movie2K und Movie2K2 prüfen Titel und Jahr. Movie2K prüft Staffel und Episode exakt. Basis 734.18 / Release 1.1.5.
 
