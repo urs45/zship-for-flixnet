@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 21,
-  "version": "734.20",
-  "sha256": "85d54e8a5f79c862832c80fd048199deffeb27025fdc8dd9be88a24ac80edc71",
-  "description": "Movie2K: JSON-Suche und Episodenpr\u00FCfung. Movie2K2: Filmdatenpr\u00FCfung. Beide mit Diagnose. Netzkino: GraphQL und Katalogsuche. Filmo: Titelsuche. KinoKing: Karten und Serverlisten. HDFilme: doppelte Aufrufe reduziert. Basis 734.19.",
-  "signature": "1wkW4aM7IvSu9wT8jCj59OdZeuvCrns0RhElhEvkkhJHNBZWODKVfbtAJEhGH0AgiBFLBYUOYskNnfv5leuCIANXqfD49QWmdMpPpRiv\u002B4WTpkmcJiC/2l\u002BTq6w90GkvKV8rKGDNiDQDwhvhedKGSUPHpu3RUbmdNrjKrBUJPNioyoIQi9d8/3l6Crs6uPlpqU55uSQ\u002B/U3uCEybtE/MBFNvMagbY8Lgn1D7RaZ0XkNOo\u002B9yJ62P4AwO6Iiv3JFYIhSvrmQ8A4K9pW18mTaeqRgx1sTmpjwJnhl4PZNQ0I4FIvGCWJxXahDYPWuxmf8boxlhzw51jw849iG4VHtwY\u002Bt4VNr1\u002BkyueclRY4I6L0tDUED/Ha4LYBrC3Rkc7jqrW6pGqmDIXsQYPeMxxtyT67wHuRva9e4PTvW/zvMx3XtK3X1NSfKR6\u002BdNKCjoVlTEwBS13d3bBn98t1boGiHQIAth7B7u6BMeGUgSX/ZZSS1MmV8rPl\u002BsKBrlOVDGsHa7"
+  "revision": 22,
+  "version": "734.21",
+  "sha256": "1a1c14095c932be8b77aacf30171be967bf5af5d042e0b9bed4b93eafb53e225",
+  "description": "Movie2K gibt Treffer fr\u00FCher zur\u00FCck und wiederholt leere Filmabfragen einmal ohne Jahresfilter. KinoKing pr\u00FCft Kurztitel, Kartenjahr und Serverlisten. Movie2K2 unterscheidet Verbindungsfehler bei Suche und Detailabruf. Basis 734.20.",
+  "signature": "kaBGWbSJtiHV65APF5JyxvLGInmrn\u002ByfLbKHhZ0fzFVRGLvpG/2RlZfxYdkG/JMFfUpopZ0dmBxSUWgZHHo8kIA7qT0LfJYK7Fnm0GVPPQiCQCAFTt9MfFssoupQIZrvYeOuwADHtcZrhWAu6eTz7bhEIkQr/UcGRjQ9Pq84J0dW7RcFOqCn/yUR5p8Ax7mcRIHH2dNW8Bwi/uTdIno1ufBNLedJNHiHCogJsfXo8tuDxW9sOpaXtni3y8ixje1uoN45KXhvdQr1I1HqJ2NC8PmUrPNnVarp6Weq6etyR\u002B9oc4gWUy1C\u002BeCqUpt32Iz07rv1Rq4DLrvPDN3BXXxbIYUOQD1q9pRmlohWuYGVyjjjvS9aLfVmY2FTZVqn6bELU5NUcDJOkEGCEsAa\u002BPKXz0khK/9fFqcGPlBV3PYAs5E7T6WFOLpfVNC4u4TMmpe0\u002B1hEB3WbzrWl9bliIiunYTEE1pH9rAPgTz\u002BXDRSu5vvAvy9JWV\u002B795h\u002B9kJwOgnl"
 }

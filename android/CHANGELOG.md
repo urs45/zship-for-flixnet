@@ -1,5 +1,8 @@
 # zShip Android – Update-Changelog
 
+## 734.21 – Revision 22
+- Movie2K gibt Treffer früher zurück und wiederholt leere Filmabfragen einmal ohne Jahresfilter. KinoKing prüft Kurztitel, Kartenjahr und Serverlisten. Movie2K2 unterscheidet Verbindungsfehler bei Suche und Detailabruf. Basis 734.20.
+
 ## 734.20 – Revision 21
 - Movie2K: JSON-Suche und Episodenprüfung. Movie2K2: Filmdatenprüfung. Beide mit Diagnose. Netzkino: GraphQL und Katalogsuche. Filmo: Titelsuche. KinoKing: Karten und Serverlisten. HDFilme: doppelte Aufrufe reduziert. Basis 734.19.
 
