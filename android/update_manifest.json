@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 24,
-  "version": "734.23",
-  "sha256": "ea7cd41006ae3eb7151dc1465543bc8c863fc2648f9299ef25b431e90d468f93",
-  "description": "KinoKing: zus\u00E4tzlicher HTML-Fallback f\u00FCr \u00E4ltere Trefferformate mit Titel-, Jahrgangs- und Episodenpr\u00FCfung. Basis 734.22.",
-  "signature": "db/ghps06amcfMpHfr9WTldKvghz2XnrETyZ5ZsHk3AftOp12ZQpwkdd/Jt3sPZQeCfqNP/jwKvperS1HXu9pmqxL4OOlyFt2lUMPYu5VwN05SfrtqFlmeRNTa1WiyuSD6MTxEWeldYAaA1tA4wenBMvmBsdFMuOBNODsZgHaWwszmn5W095Gay7FEFNKcY6n\u002BnhxifGsC1OSubn8i2CjDi/AkSC1mD9tFHfHaMhXM2aIaYfxstvrrEM0KjSiksMUilqJiGffbeY2Yu4zPO/ksWLZ7SuDmCKZN8DxaGtzzHWLMxgVc5AD9oa5daDElPBtMpb0OeJi5APl0\u002Bth7a4PoDRpKDS1JXTXYZOHykm1zJ8JZ1\u002B3O0c0Hk5UZLjMzocGXdF\u002Bn\u002B/PJE1809UzaTTPzny/exxDRGyWhEAKPZgjxy/7PSApsDDHhfMMrzq8heX3X9ZwfeybeYo5xTcsNu4yiOZSD/YsDUrsPzrtxqKIGgD4TsYt3g/Zd1ylH15Fj23"
+  "revision": 25,
+  "version": "734.24",
+  "sha256": "faa1dc40358de68d7bcfa79ecf9f2cd830d5d181c8d897427be979341b29d8cf",
+  "description": "Filmo und Moflix ber\u00FCcksichtigen Byse. Huhu, Kool, Oha und Vavoo erkennen weitere Byse-Domains. Aufl\u00F6sung bei Auswahl nach Hosterpr\u00FCfung. Basis 734.23.",
+  "signature": "Kksc/CRScQw\u002BIhiJkAXyKG4j2qrL7g07fumtBOIvoPCOlI5wJ0G60wah7fbWxF8DbxPr2Yefq0Cy3qg57ymgmbE39Fb\u002B\u002BVwnOI6\u002BfhQBx/i8v\u002B8M2EoHuFzhitku/iy1d4qs8b0FiURPDgMiIEKkQrB7NCsqPGdXKSZqi93QDLFWTRpgJQv5SmLZKMGOpULGIcICivBxVcbQRJ8V0VUPD2JiQatErEbvCCUGVcgdN0\u002BKPnqmJiaNwj7e3XCDn7PdSUnsIYdSVoitlNgzoFP64VnJzkAtlwDGRYno3N5nSE8syOCe35BcgrxWx0HwQlfTfraahqyO8n2xUP0PDluX\u002BDuVWzwLzn3UB9B7So0iAJXIXEvwJR4dBXtoHFpqfH3Ny4Ur6KHOGMqQNC/nhNvF91XA7dvXfzRibiV8Cq\u002BZmDhcuu0Y5lSrV/wnoMe6BF1H8hwwlki1m2gGRJ4fqczcsxDJuTz5RSBvbnfZFZHbJP6rH704VIpTrALaOpx7U9U4"
 }

@@ -1,5 +1,8 @@
 # zShip Android – Update-Changelog
 
+## 734.24 – Revision 25
+- Filmo und Moflix berücksichtigen Byse. Huhu, Kool, Oha und Vavoo erkennen weitere Byse-Domains. Auflösung bei Auswahl nach Hosterprüfung. Basis 734.23.
+
 ## 734.23 – Revision 24
 - KinoKing: zusätzlicher HTML-Fallback für ältere Trefferformate mit Titel-, Jahrgangs- und Episodenprüfung. Basis 734.22.
 
