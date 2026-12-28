@@ -39,6 +39,13 @@
     },
     {
       "name": "Play Suisse",
+      "additional_titles": [
+        {"title": "ManneZimmer", "year": 1997},
+        {"title": "Fertig lustig", "year": 2000},
+        {"title": "Fascht e Familie", "year": 1994},
+        {"title": "Schöni Uussichte", "year": 2005},
+        {"title": "Bürgerbüro", "year": 2002}
+      ],
       "icon": "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/addons/plugin.video.themoviedb.helper//resources/icons/themoviedb/default.png",
       "path": "plugin://plugin.video.themoviedb.helper/?first_air_date.gte=T-14600&first_air_date.lte=T-0&info=discover&sort_by=first_air_date.desc&tmdb_id=None&tmdb_type=tv&watch_region=CH&with_genres=10759%20%2f%2035%20%2f%2080%20%2f%2018%20%2f%2010751%20%2f%209648%20%2f%2010765%20%2f%2010766%20%2f%2010768%20%2f%2037&with_id=True&with_original_language=en%7cde&with_separator=OR&with_watch_providers=691"
     },
