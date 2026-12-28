@@ -39,6 +39,7 @@
     },
     {
       "name": "Play Suisse",
+      "additional_tmdb_ids": [83194, 70077, 63402, 137063, 73973],
       "additional_titles": [
         {"title": "ManneZimmer", "year": 1997},
         {"title": "Fertig lustig", "year": 2000},
