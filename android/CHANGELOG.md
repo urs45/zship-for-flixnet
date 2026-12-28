@@ -1,5 +1,8 @@
 # zShip Android – Update-Changelog
 
+## 734.23 – Revision 24
+- KinoKing: zusätzlicher HTML-Fallback für ältere Trefferformate mit Titel-, Jahrgangs- und Episodenprüfung. Basis 734.22.
+
 ## 734.22 – Revision 23
 - Movie2K: zusätzliche Titel- und Staffelvarianten. KinoKing: erweiterter Titelvergleich mit Identitätsprüfung und bis zu zwei Kandidatentiteln im Debug-Log. Movie2K2: genauere Netzwerkdiagnose. Basis 734.21.
 

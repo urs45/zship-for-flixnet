@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 23,
-  "version": "734.22",
-  "sha256": "cb822f5a986559f7b966454ce0dbde0e29804ed0ca9fb22b8e0ce59f63b74b63",
-  "description": "Movie2K: zus\u00E4tzliche Titel- und Staffelvarianten. KinoKing: erweiterter Titelvergleich mit Identit\u00E4tspr\u00FCfung und bis zu zwei Kandidatentiteln im Debug-Log. Movie2K2: genauere Netzwerkdiagnose. Basis 734.21.",
-  "signature": "d/UTaur199O9dghMr9NF0QILOw1lfRCIxjbvYWA/gA1leip5iHO4CUKVzzcypYX7WWJXnONWnGxDmX9CNHthEWQGrdSEb9d/aadX4B\u002Bsad3dj6KAl4zuTKoJ561\u002BMblzkG3FD7jWpalZ\u002B3S0RgoDeeOysPkYfVrS8hNOtL8D\u002Bq9m6\u002B/M4lE8MIV\u002BOOcKXV2i0X1TeaCWkLDJWMDDkXkXSy9KzMwLjncOT7PwjSTyiFQE1BBAtMpy7prGs7hyKkUi8aQp2dLy6QZIwgRJofpNUdwJ8uNSH6PPHWLc8S6ma1qaoQwGMFJO5IUdxBkWju5GNaUMPSDkjjbf\u002BSwj0z5449OmHJ\u002BXXZZ/OFXpcI4lq\u002BDLLz4QVZbSuZh0POq59fYw30dx9qXO1zIH8HxB6khA4zKL16NRxegwnCjuFDbCyC4wDl5/slbUIM680BIpMugX4wTQHXaO3jIw9m1CY4UgK/Hj63ZhrczBoi4VR8rL8nEjKVqVShTDH2644t8kEnx1"
+  "revision": 24,
+  "version": "734.23",
+  "sha256": "ea7cd41006ae3eb7151dc1465543bc8c863fc2648f9299ef25b431e90d468f93",
+  "description": "KinoKing: zus\u00E4tzlicher HTML-Fallback f\u00FCr \u00E4ltere Trefferformate mit Titel-, Jahrgangs- und Episodenpr\u00FCfung. Basis 734.22.",
+  "signature": "db/ghps06amcfMpHfr9WTldKvghz2XnrETyZ5ZsHk3AftOp12ZQpwkdd/Jt3sPZQeCfqNP/jwKvperS1HXu9pmqxL4OOlyFt2lUMPYu5VwN05SfrtqFlmeRNTa1WiyuSD6MTxEWeldYAaA1tA4wenBMvmBsdFMuOBNODsZgHaWwszmn5W095Gay7FEFNKcY6n\u002BnhxifGsC1OSubn8i2CjDi/AkSC1mD9tFHfHaMhXM2aIaYfxstvrrEM0KjSiksMUilqJiGffbeY2Yu4zPO/ksWLZ7SuDmCKZN8DxaGtzzHWLMxgVc5AD9oa5daDElPBtMpb0OeJi5APl0\u002Bth7a4PoDRpKDS1JXTXYZOHykm1zJ8JZ1\u002B3O0c0Hk5UZLjMzocGXdF\u002Bn\u002B/PJE1809UzaTTPzny/exxDRGyWhEAKPZgjxy/7PSApsDDHhfMMrzq8heX3X9ZwfeybeYo5xTcsNu4yiOZSD/YsDUrsPzrtxqKIGgD4TsYt3g/Zd1ylH15Fj23"
 }
