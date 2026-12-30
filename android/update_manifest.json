@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 25,
-  "version": "734.24",
-  "sha256": "faa1dc40358de68d7bcfa79ecf9f2cd830d5d181c8d897427be979341b29d8cf",
-  "description": "Filmo und Moflix ber\u00FCcksichtigen Byse. Huhu, Kool, Oha und Vavoo erkennen weitere Byse-Domains. Aufl\u00F6sung bei Auswahl nach Hosterpr\u00FCfung. Basis 734.23.",
-  "signature": "Kksc/CRScQw\u002BIhiJkAXyKG4j2qrL7g07fumtBOIvoPCOlI5wJ0G60wah7fbWxF8DbxPr2Yefq0Cy3qg57ymgmbE39Fb\u002B\u002BVwnOI6\u002BfhQBx/i8v\u002B8M2EoHuFzhitku/iy1d4qs8b0FiURPDgMiIEKkQrB7NCsqPGdXKSZqi93QDLFWTRpgJQv5SmLZKMGOpULGIcICivBxVcbQRJ8V0VUPD2JiQatErEbvCCUGVcgdN0\u002BKPnqmJiaNwj7e3XCDn7PdSUnsIYdSVoitlNgzoFP64VnJzkAtlwDGRYno3N5nSE8syOCe35BcgrxWx0HwQlfTfraahqyO8n2xUP0PDluX\u002BDuVWzwLzn3UB9B7So0iAJXIXEvwJR4dBXtoHFpqfH3Ny4Ur6KHOGMqQNC/nhNvF91XA7dvXfzRibiV8Cq\u002BZmDhcuu0Y5lSrV/wnoMe6BF1H8hwwlki1m2gGRJ4fqczcsxDJuTz5RSBvbnfZFZHbJP6rH704VIpTrALaOpx7U9U4"
+  "revision": 26,
+  "version": "734.25",
+  "sha256": "cc7367229b851aeb81a4d28e7a7e39001c67174207d246a9ac42a8a1d4e36dc9",
+  "description": "Kellerkino: Filmquellen \u00FCber Video Manager, bisherige Player als R\u00FCckfall, KK5-Diagnose. Basis 734.24.",
+  "signature": "FE1Zg9QfK67vMJiRvegs/PvMd1MaxvHYUiQBw7qV1zSvDgMFyIM9YB\u002B6wCV2k2a\u002Bv\u002BnYKLWVFejgz2x8wTF/Nvn1Odwj7Lr5F5PLOPI\u002BRDII6o2hKDwpgGa4Pto60JBP/cekJCxT0rnBzLQf6AZvh8HCzYo1HQMVnA3NOthIMB1jJo0z8OgwTkfhMdANiLSITZdiK29PK8I1jNN2j\u002BqZ9OM6c47UnwSSXhK9LSjr0lv8mOHEQ7sPozjzuEjO7Ds/IdmiEsHfkg0dXFnusJpwa2vTGa49Vhsa3kVtiSZlEutuQEMv4r54kdhYSn3j236DqqW49KcWssVgbpV0uySKYhWWnbymv0T5N7Q1AlkqDUoR6IWtL1Z8YD0Z6/toGRxidy4v3vBKlAicctw5lIuMqobpjktxkczoGbMuz9pvWCS6eBYBgMQwITVxqlM/afBccnF9Y/h4YUAyAm6\u002BxbfOOSSBYEKRI3lu6ET/PVL8qcB28lWAGi7uDtBgVlQpPtgX"
 }

@@ -1,5 +1,8 @@
 # zShip Android – Update-Changelog
 
+## 734.25 – Revision 26
+- Kellerkino: Filmquellen über Video Manager, bisherige Player als Rückfall, KK5-Diagnose. Basis 734.24.
+
 ## 734.24 – Revision 25
 - Filmo und Moflix berücksichtigen Byse. Huhu, Kool, Oha und Vavoo erkennen weitere Byse-Domains. Auflösung bei Auswahl nach Hosterprüfung. Basis 734.23.
 
