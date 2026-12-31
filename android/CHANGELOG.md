@@ -1,5 +1,8 @@
 # zShip Android – Update-Changelog
 
+## 734.27 – Revision 28
+- FilmPro – filmpalast.my und aktueller DeVideoSRC-Player für Filme und Serien. Basis 734.26.
+
 ## 734.26 – Revision 27
 - xCine.io – Filmsuche, Episoden und Serienkatalog. Basis 734.25.
 

@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 27,
-  "version": "734.26",
-  "sha256": "94fa59d4e8da541bd5b43179eaf2458421355e8656319fbb6b25292005659153",
-  "description": "xCine.io \u2013 Filmsuche, Episoden und Serienkatalog. Basis 734.25.",
-  "signature": "PeGsG7K8QJXY\u002BpRHGF3Yhdj/dePDZ/cHEkRMgD/q01bt7qV6AxVPtNB7c0eXqr0PRvtWl3TQzGqm67pxZMHi/BuBfxBr7TsSVaqQk/lkdyJw\u002BiN2zfZ6UkL9GGVLh3j3sXRUvLp3eIwSGiSpzWZ5tJ9j1xKptTrC7tuMlCC4qYgGCeUusYgtDNx1RkRfdkgB3aWnC5ZnK4r\u002BhnMvhn25QsrO12iQBTpAVSejxtT1ALn5G/dC\u002BsZU9pc3u6YeABv38lo\u002BhNEnHgYbiPyyJQ449v/ZTCFxC\u002BYhlNSAMRITj5MDjejjuo5ALZ2KZmcAMpPmajJxLnD1qwUUTQjFo/O/iXG8PE7VG3ID8lLOirybX4GKPSZy0Qeloh0K4WedYOKJNtgBmpF05zR7ecwgIlnphPrLzjG8rclbN1iyRpAqSSxhA1PmgQPCUtmSXhObRA9SlZmUlkYJvNz9pHys98V5s8yJ4zY4fKsZnSnRTPBP/5Mtqhk\u002BvFsYZ4LhnLEkl4tX"
+  "revision": 28,
+  "version": "734.27",
+  "sha256": "c3aed8f07551f96a838846b6d12c1924fea8bd8dbbfec56190d4cef848d81588",
+  "description": "FilmPro \u2013 filmpalast.my und aktueller DeVideoSRC-Player f\u00FCr Filme und Serien. Basis 734.26.",
+  "signature": "E\u002Bc7g4ys\u002BOUWMzySOryUn6BDk75zo3igsveRV6hYJVI/7cHGuZiPhDVc6Zr3hq89ch8iiCF3t6/iGYvrdf8x2vJWnBWs3mR8qcKcHcpvk10oGJXgMVzazKgUGQ80V5V1fmz\u002BxQ6tHgUt9KYxD1UgiwNTJAEW7MfU2iIBXgDXXXaWIBpclQfUAK81lzLt0ksuZYBBT5EGTxTJXiO03KTvJHTAWhS\u002B2S5pX/0\u002B7BnwrKrjkuo9V5Hq\u002BpZrfG1uULb9IcD0Da5iaobrXyUM3DkhiZexTh8DeRGu8uX0ht\u002BgULWzhlQBodFeFfpP4eFkOiaGSCAKY1Uc/TcW1QEPk4qe9/82li\u002B9tBle\u002B0v38ahhXI3f5/KU36/jWfWuQxVtFpvhNGk4hS51XZPrlc8sF6jG7l4cetdkkVbbNMvXghTC24m4dC906CwqThK2T\u002Bg8rBsIFloUQDFstILTo8ybFA1cEpGMXU63UYnXGw/0dTumSXmuQClvyIasBljjYo25mZZx"
 }
