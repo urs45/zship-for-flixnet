@@ -1,5 +1,8 @@
 # zShip Android – Update-Changelog
 
+## 734.26 – Revision 27
+- xCine.io – Filmsuche, Episoden und Serienkatalog. Basis 734.25.
+
 ## 734.25 – Revision 26
 - Kellerkino: Filmquellen über Video Manager, bisherige Player als Rückfall, KK5-Diagnose. Basis 734.24.
 

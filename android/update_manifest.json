@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 26,
-  "version": "734.25",
-  "sha256": "cc7367229b851aeb81a4d28e7a7e39001c67174207d246a9ac42a8a1d4e36dc9",
-  "description": "Kellerkino: Filmquellen \u00FCber Video Manager, bisherige Player als R\u00FCckfall, KK5-Diagnose. Basis 734.24.",
-  "signature": "FE1Zg9QfK67vMJiRvegs/PvMd1MaxvHYUiQBw7qV1zSvDgMFyIM9YB\u002B6wCV2k2a\u002Bv\u002BnYKLWVFejgz2x8wTF/Nvn1Odwj7Lr5F5PLOPI\u002BRDII6o2hKDwpgGa4Pto60JBP/cekJCxT0rnBzLQf6AZvh8HCzYo1HQMVnA3NOthIMB1jJo0z8OgwTkfhMdANiLSITZdiK29PK8I1jNN2j\u002BqZ9OM6c47UnwSSXhK9LSjr0lv8mOHEQ7sPozjzuEjO7Ds/IdmiEsHfkg0dXFnusJpwa2vTGa49Vhsa3kVtiSZlEutuQEMv4r54kdhYSn3j236DqqW49KcWssVgbpV0uySKYhWWnbymv0T5N7Q1AlkqDUoR6IWtL1Z8YD0Z6/toGRxidy4v3vBKlAicctw5lIuMqobpjktxkczoGbMuz9pvWCS6eBYBgMQwITVxqlM/afBccnF9Y/h4YUAyAm6\u002BxbfOOSSBYEKRI3lu6ET/PVL8qcB28lWAGi7uDtBgVlQpPtgX"
+  "revision": 27,
+  "version": "734.26",
+  "sha256": "94fa59d4e8da541bd5b43179eaf2458421355e8656319fbb6b25292005659153",
+  "description": "xCine.io \u2013 Filmsuche, Episoden und Serienkatalog. Basis 734.25.",
+  "signature": "PeGsG7K8QJXY\u002BpRHGF3Yhdj/dePDZ/cHEkRMgD/q01bt7qV6AxVPtNB7c0eXqr0PRvtWl3TQzGqm67pxZMHi/BuBfxBr7TsSVaqQk/lkdyJw\u002BiN2zfZ6UkL9GGVLh3j3sXRUvLp3eIwSGiSpzWZ5tJ9j1xKptTrC7tuMlCC4qYgGCeUusYgtDNx1RkRfdkgB3aWnC5ZnK4r\u002BhnMvhn25QsrO12iQBTpAVSejxtT1ALn5G/dC\u002BsZU9pc3u6YeABv38lo\u002BhNEnHgYbiPyyJQ449v/ZTCFxC\u002BYhlNSAMRITj5MDjejjuo5ALZ2KZmcAMpPmajJxLnD1qwUUTQjFo/O/iXG8PE7VG3ID8lLOirybX4GKPSZy0Qeloh0K4WedYOKJNtgBmpF05zR7ecwgIlnphPrLzjG8rclbN1iyRpAqSSxhA1PmgQPCUtmSXhObRA9SlZmUlkYJvNz9pHys98V5s8yJ4zY4fKsZnSnRTPBP/5Mtqhk\u002BvFsYZ4LhnLEkl4tX"
 }
