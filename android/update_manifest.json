@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 28,
-  "version": "734.27",
-  "sha256": "c3aed8f07551f96a838846b6d12c1924fea8bd8dbbfec56190d4cef848d81588",
-  "description": "FilmPro \u2013 filmpalast.my und aktueller DeVideoSRC-Player f\u00FCr Filme und Serien. Basis 734.26.",
-  "signature": "E\u002Bc7g4ys\u002BOUWMzySOryUn6BDk75zo3igsveRV6hYJVI/7cHGuZiPhDVc6Zr3hq89ch8iiCF3t6/iGYvrdf8x2vJWnBWs3mR8qcKcHcpvk10oGJXgMVzazKgUGQ80V5V1fmz\u002BxQ6tHgUt9KYxD1UgiwNTJAEW7MfU2iIBXgDXXXaWIBpclQfUAK81lzLt0ksuZYBBT5EGTxTJXiO03KTvJHTAWhS\u002B2S5pX/0\u002B7BnwrKrjkuo9V5Hq\u002BpZrfG1uULb9IcD0Da5iaobrXyUM3DkhiZexTh8DeRGu8uX0ht\u002BgULWzhlQBodFeFfpP4eFkOiaGSCAKY1Uc/TcW1QEPk4qe9/82li\u002B9tBle\u002B0v38ahhXI3f5/KU36/jWfWuQxVtFpvhNGk4hS51XZPrlc8sF6jG7l4cetdkkVbbNMvXghTC24m4dC906CwqThK2T\u002Bg8rBsIFloUQDFstILTo8ybFA1cEpGMXU63UYnXGw/0dTumSXmuQClvyIasBljjYo25mZZx"
+  "revision": 29,
+  "version": "734.28",
+  "sha256": "8b705c7f1e1fa2b53ae13e38fc93bfabdc6b0b05a635005cacd23b3749ac3cbb",
+  "description": "FilmPro \u2013 interne Film- und Episodenlinks im Suchfilter zulassen. Basis 734.27.",
+  "signature": "1ybV2ylU4N1vGJjfxzU5sxc92EeTUQKi9Bhyy1UlMugBHWjfgSeTs7Vz6fXYDkrkZ9ineoJKOA0JWVte54urfpUmwa0wlMnFaiNh3D7EqkHAd1grMrxqnqCZRSoY03Gy2sbagVikGhPUX0IVplIKiOmVVEDAneai8YrnBKHjb5llKTd/xCeLx\u002BfoNef0uFnpmMkIgJNAz0ijao/zZoThHlfMUoNriIe8JPulO676Pzth0QryS0gq8XemACISa/m58kod\u002Bm7GwO7XaBJSYjgWyx4g\u002BHmiF/RThNIhZxJlT5HA9Z588ymNso4Oe1031kcdRN4NpB1slc2qhx9/FtMqzjKj1m5tGKgxedGSSoNpJQJr4RI73NZc1wY1mcSvBiCP5WukED1P2vphYrAW5PU/8\u002B6Bdhodifrbagx1CPVWYk6UYPb3r4rLzajRGQEHAH\u002BPb5j7c3q78g5t7yabOISfJn41ax4l3dl59jqRrBnbI07dfWj/5VU0QvPQfGjWvlMe"
 }

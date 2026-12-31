@@ -1,5 +1,8 @@
 # zShip Android – Update-Changelog
 
+## 734.28 – Revision 29
+- FilmPro – interne Film- und Episodenlinks im Suchfilter zulassen. Basis 734.27.
+
 ## 734.27 – Revision 28
 - FilmPro – filmpalast.my und aktueller DeVideoSRC-Player für Filme und Serien. Basis 734.26.
 
