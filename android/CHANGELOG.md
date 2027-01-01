@@ -1,5 +1,8 @@
 # zShip Android – Update-Changelog
 
+## 734.30 – Revision 31
+- BurningSeries – manuelle Katalogsuche als aktualisierbares Modul. Basis 734.29.
+
 ## 734.29 – Revision 30
 - TopStreamFilm – topstreamfilm.best, DeVideoSRC und aktualisierte Hosterlinks. Basis 734.28.
 
