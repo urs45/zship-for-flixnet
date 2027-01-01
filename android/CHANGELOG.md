@@ -1,5 +1,8 @@
 # zShip Android – Update-Changelog
 
+## 734.29 – Revision 30
+- TopStreamFilm – topstreamfilm.best, DeVideoSRC und aktualisierte Hosterlinks. Basis 734.28.
+
 ## 734.28 – Revision 29
 - FilmPro – interne Film- und Episodenlinks im Suchfilter zulassen. Basis 734.27.
 
