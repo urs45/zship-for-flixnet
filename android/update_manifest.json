@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 31,
-  "version": "734.30",
-  "sha256": "f31bea227eb972df7e8c33135cd1dcda690a9d4bc7c0f3eb4091bc41f8827991",
-  "description": "BurningSeries \u2013 manuelle Katalogsuche als aktualisierbares Modul. Basis 734.29.",
-  "signature": "yecp7RiN3VDYTr5YTdtYv5i5ObMH9VtLlM2z24XEqN7O4AwFVyVFLuX1gtdt9a6/GqgdKcFxzUfokSlNKuthkGN34rGKKSKksMQpumTn4toMkMTd55XnLoEaAW2A9hSO247uu1ZlYrtzOiRQO6ztsdSOG66udMw2otboGInjKO3Bz5v3EURutBq7vGW1brJ/UKMy\u002BXlaYh3yaUCu/IF6APN1kNfPleDWWPDDrs5n/zL5ZKch6LEkHICD4k01shR\u002BVBuiLDeJxEan11xzpXKAYPonvVX9hbEjx0WlYWQoKTOQMMtJsdICjTBkY8nK\u002BOyCKqD9adYXEDiSmOSGs\u002BCA9m6amOxGyK9aY6s2Fkx24EDRsMjmZ/k68QFT4BoZmrmUrVd38h4NBPfBFbQeFnx8WoK5Ok5HXYKsE1fsCKebrdpUnJ9cqgNHt\u002BXsAwfpnb1HWBeGjG\u002BIKoOuMcoBMrZjzkkalisXwqrmrFPN2pkBjxOh0lbfqP/KqIBxcCsjU218"
+  "revision": 32,
+  "version": "734.31",
+  "sha256": "04d6576e2fdd77dc97c4029d6b39fdebb3380b52e549e00e749d5482494faea9",
+  "description": "FHDfilme \u2013 hd-filme.stream, Film- und Episodensuche, Diagnose. TELE-Trailer-IDs aus Build 787. Basis 734.30.",
+  "signature": "vCdw79eublFs/wo4\u002BZf6/xnK4iTh\u002BppMRXK1QWH3C4FU4QHUJxLWnSgXBhk/oONIJbUljgKsCz\u002BXvnP6rbwk9EUnatB9\u002Bv9fR7LOMmi1t8FcIujRPRlmiv2Xz/hy7qX\u002BC7bg4rQlP0kuKQYBJGG2f0Kk7zodK\u002B6KjPzpyscPqBlD6xujXTLKvzAyErmN8aLVoa7lgdVaB6/0zgFO30qRERq0Jl08ov5oyrMXOWPfki1aXkkLPCnF14Q6oOklbY\u002BUUy1BoGcagHz0ID1/8AWHST1fQX7AfimpD\u002BppOuNmOmro7vPb9/VSNz3eZzt0MU6e9viv/zAKmWH1sk32Ed8PV/ik3yxDRdn\u002B/dEehPbxyscxWmjFPDBsYhKxy2f0CL9VVYC3tjTwlhxeAPEyXKCwmNyL9t5\u002BmHCQtXPCPuIQR9Y4d0vOe08Rr6DZ8f5hRhSO0gsWywUzNFgDJQyqcddjBiZLFzhl9lYAv9APyxSqSJQgxkl/ce7TRseP7jGjAvlw"
 }
