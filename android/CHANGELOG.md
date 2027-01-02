@@ -1,5 +1,8 @@
 # zShip Android – Update-Changelog
 
+## 734.32 – Revision 33
+- FHDfilme – Suche und Diagnose nach StreamCloud-Vorbild. Basis 734.31.
+
 ## 734.31 – Revision 32
 - FHDfilme – hd-filme.stream, Film- und Episodensuche, Diagnose. TELE-Trailer-IDs aus Build 787. Basis 734.30.
 

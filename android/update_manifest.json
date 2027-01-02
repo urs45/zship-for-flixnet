@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 32,
-  "version": "734.31",
-  "sha256": "04d6576e2fdd77dc97c4029d6b39fdebb3380b52e549e00e749d5482494faea9",
-  "description": "FHDfilme \u2013 hd-filme.stream, Film- und Episodensuche, Diagnose. TELE-Trailer-IDs aus Build 787. Basis 734.30.",
-  "signature": "vCdw79eublFs/wo4\u002BZf6/xnK4iTh\u002BppMRXK1QWH3C4FU4QHUJxLWnSgXBhk/oONIJbUljgKsCz\u002BXvnP6rbwk9EUnatB9\u002Bv9fR7LOMmi1t8FcIujRPRlmiv2Xz/hy7qX\u002BC7bg4rQlP0kuKQYBJGG2f0Kk7zodK\u002B6KjPzpyscPqBlD6xujXTLKvzAyErmN8aLVoa7lgdVaB6/0zgFO30qRERq0Jl08ov5oyrMXOWPfki1aXkkLPCnF14Q6oOklbY\u002BUUy1BoGcagHz0ID1/8AWHST1fQX7AfimpD\u002BppOuNmOmro7vPb9/VSNz3eZzt0MU6e9viv/zAKmWH1sk32Ed8PV/ik3yxDRdn\u002B/dEehPbxyscxWmjFPDBsYhKxy2f0CL9VVYC3tjTwlhxeAPEyXKCwmNyL9t5\u002BmHCQtXPCPuIQR9Y4d0vOe08Rr6DZ8f5hRhSO0gsWywUzNFgDJQyqcddjBiZLFzhl9lYAv9APyxSqSJQgxkl/ce7TRseP7jGjAvlw"
+  "revision": 33,
+  "version": "734.32",
+  "sha256": "849d98a7cc3a9c6b9afe14b8dcae5be8a8a7c4b91f7ee353ecccaee681f46b88",
+  "description": "FHDfilme \u2013 Suche und Diagnose nach StreamCloud-Vorbild. Basis 734.31.",
+  "signature": "ycg4LYxz40iod8o3L9lYF6SPswzzfuaEcNXsuVP7\u002BZ91BujAvDbjWCJJJSq9RLRZAdjkGewBgMXGTx2/NXUCeHDXJH8DQEmmyLhPGM/diNy\u002BiVBPMw2CfnEmP0rakCvSHX5KHc8kF6i5gogFp5P0HklH2vNHFRHtsqrU7Xlv59eGGuXMkKdoTWVj1i0pJBtDOk24A5L4GRzoY49bw7tHEckCk3cPwLkZk6iLHydec\u002BWhJFGsyFFoctgD3CVoRuddElyh\u002BETENvVV5iblGCcwCIMdKlEHGGDPV1Ye6XxMKjsezj2/Rkv7vOUmECbNslrb8szh/9B0DYC/bzC\u002BSsIm3v7i6o9HceBMfQhhCnnR0uhokkyssBgi87Iql\u002BA89H0ZerQlulHiHcwZJzlPnKuCe5CXOQFq/Ht7316MmRPRLlRtXPP5btzXqN2h4QX6MBFVmC5EpR/dz8bC\u002Bm\u002BJWBcfl/KDx5b1L28My5T4ALxoj\u002ByVY0/NtXNYhuFJlU30Y34a"
 }
