@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 35,
-  "version": "734.34",
-  "sha256": "b4cebb50d133043b9c203ad39542b0e1c8a003e4162c30cc17490c1837b10812",
-  "description": "Standardsuche \u2013 Fr\u00FChstart nach 30 Sekunden bei automatischer Wiedergabe ab Build 792. Basis 734.33.",
-  "signature": "kEfIaH8L3mvKBXM6RE1pKa/O8m8p5xUCSsqS3fdbfrdfZi8sLJ8R2O4\u002Beo1x1TOb/NOcEJpUd4bxWRpMqoyNjcCT5XwZ994EiNMDNZEO6KLYPnTkazUq2cTYlWw27AfoOCe7wOKc7gFXtAFdw0y2eHDCoeYw8/ykiXicR2fqCWNRuWdHbgO5gCR5OuZFpx\u002BjCKUCJXjmToqC0i2wCduIB5bni/8kJRu2PZEhywoYhHEK1jieqNrr9MyT\u002BbAp2vjVDY4qsCUs1JzlIaxJEGO6jbT2ZpH2Kppn\u002B5a0ftOsZkQ599ymMgR06ND8qPx\u002BX2pYmcEK0lzx5tcdBxkeKbIBIKkaKgnBrKmG\u002BEnWCoXWDkgWlZrtWKTsA7MYn8Xhos/\u002B40bQO9Ffkv7Jb3zY1ViNmp09eLqIxMy0gZOwhE\u002B2jOcYDUs01F4EUkFkY21DU2GSaraTZAb4ajWLoqREmaGyZH21sR6BajLi8rXakHPIRx7FZoP5WjLlQy8Fb6M/n9r0"
+  "revision": 36,
+  "version": "734.35",
+  "sha256": "1e77fc7b393a35066b07c08ca30052cab70ed99827447392cf607eeeeaae7d3f",
+  "description": "zShip 1.1.7 \u2013 Bew\u00E4hrte Suchmodule aus 734.33. Die APK steuert die automatische Updatepr\u00FCfung und die Fallback-Suche.",
+  "signature": "A1qik1cWGm/n0juGzT7CrBezQZDpFUIs6vFgku4IR7ZfEoMlCuO/haRTphb/OA9ushx1at49y4nGGI3HZmCw/vlpxYjUN9FTBIfsFFPo/1T\u002B35x\u002BNAydCr0ngc2rpWJ6NQemGoB9BSr/6s0qiOjpVKTj6AUrGTDBw8Kwk3V6Irqwiw/xMhoQeZSD3KeWJ4cmkA0FnRdWFXLS7hwdhzXbCv2GJmtfZA7nxzLQN10mgknzO4/dgvDpEy39FUNs9g30VlNx9GmYCeKIbE/T5t4vyEQY2SeHhg6qFw/VxFgqmCzVik/Tkqrw/nYmJtNFU1ihzwANmxMyIGAU3tTsTEebaE0FAPjrn1TMHvYJ9lQ8NAxRh6nrEPmJtLF5gYTjHNcK/EnBCLp9\u002BWsp2bT0v4fKQzvUPpAFFse\u002Bx2NTSS4mfABSjQSV6Y595Ug97fs4RzIVx2HXGaPvJETkFsABu8H9DuugX1YbOnUrKcwj5hYNUEweZ77ckUiheWt30Jy6OxV9"
 }

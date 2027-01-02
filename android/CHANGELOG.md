@@ -1,5 +1,8 @@
 # zShip Android – Update-Changelog
 
+## 734.35 – Revision 36
+- zShip 1.1.7 – Bewährte Suchmodule aus 734.33. Die APK steuert die automatische Updateprüfung und die Fallback-Suche.
+
 ## 734.34 – Revision 35
 - Standardsuche – Frühstart nach 30 Sekunden bei automatischer Wiedergabe ab Build 792. Basis 734.33.
 
