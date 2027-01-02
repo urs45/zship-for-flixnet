@@ -1,5 +1,8 @@
 # zShip Android – Update-Changelog
 
+## 734.33 – Revision 34
+- FHDfilme – Hosterprüfung wie bei StreamCloud und Diagnose abgelehnter Links. Basis 734.32.
+
 ## 734.32 – Revision 33
 - FHDfilme – Suche und Diagnose nach StreamCloud-Vorbild. Basis 734.31.
 
