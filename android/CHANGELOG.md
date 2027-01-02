@@ -1,5 +1,8 @@
 # zShip Android – Update-Changelog
 
+## 734.34 – Revision 35
+- Standardsuche – Frühstart nach 30 Sekunden bei automatischer Wiedergabe ab Build 792. Basis 734.33.
+
 ## 734.33 – Revision 34
 - FHDfilme – Hosterprüfung wie bei StreamCloud und Diagnose abgelehnter Links. Basis 734.32.
 

@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "revision": 34,
-  "version": "734.33",
-  "sha256": "1e77fc7b393a35066b07c08ca30052cab70ed99827447392cf607eeeeaae7d3f",
-  "description": "FHDfilme \u2013 Hosterpr\u00FCfung wie bei StreamCloud und Diagnose abgelehnter Links. Basis 734.32.",
-  "signature": "wxeylES0XLHcg5ZvX9ZoWTmnWLF340povtQClaFzV1DpJXCeUP/vaxED\u002BkIJ5KUCZAN9CZ0qTcsAmpPOi6zBxZ3rtDQLDu9MLmbHUcPKbaJjOlxBI4YI5b5PMDUGb3X8Br3UeVu4yV52UbVhvQaA7TUmtjmqjhYNL/4am0VOjQfDmRTKYMYH48t6iageyZVpcztJgVvwkYmcCXK//w1sI2q9yNu\u002BuKmX/r7\u002BDnos5MH\u002BBLx\u002BwsCPA0AUjrftxfJEOn2p/wGGsj7Kpd\u002Bo03ieuL\u002B0httBrcIarUTAnrhf8dR4cqmW1J8rkI92RLoVWZN8HwF3xIJG9gYXy1WiHPuR2o140J/IJ0Rwf\u002BKpCQQlQGX5MpqfKfD2c9UYLvvg2ABKQEzgQ4KzIy4p8jDf0mHFywDxaOj/6QRaf4pWvDemNoyRyCcJv8rcP\u002BZc28fMIzcnyXgkHKtA4cvo5VIFt8IxK8vqJ0u2o8BKE5Uu7i61pluUmBEvhewsituXYS2iHunG"
+  "revision": 35,
+  "version": "734.34",
+  "sha256": "b4cebb50d133043b9c203ad39542b0e1c8a003e4162c30cc17490c1837b10812",
+  "description": "Standardsuche \u2013 Fr\u00FChstart nach 30 Sekunden bei automatischer Wiedergabe ab Build 792. Basis 734.33.",
+  "signature": "kEfIaH8L3mvKBXM6RE1pKa/O8m8p5xUCSsqS3fdbfrdfZi8sLJ8R2O4\u002Beo1x1TOb/NOcEJpUd4bxWRpMqoyNjcCT5XwZ994EiNMDNZEO6KLYPnTkazUq2cTYlWw27AfoOCe7wOKc7gFXtAFdw0y2eHDCoeYw8/ykiXicR2fqCWNRuWdHbgO5gCR5OuZFpx\u002BjCKUCJXjmToqC0i2wCduIB5bni/8kJRu2PZEhywoYhHEK1jieqNrr9MyT\u002BbAp2vjVDY4qsCUs1JzlIaxJEGO6jbT2ZpH2Kppn\u002B5a0ftOsZkQ599ymMgR06ND8qPx\u002BX2pYmcEK0lzx5tcdBxkeKbIBIKkaKgnBrKmG\u002BEnWCoXWDkgWlZrtWKTsA7MYn8Xhos/\u002B40bQO9Ffkv7Jb3zY1ViNmp09eLqIxMy0gZOwhE\u002B2jOcYDUs01F4EUkFkY21DU2GSaraTZAb4ajWLoqREmaGyZH21sR6BajLi8rXakHPIRx7FZoP5WjLlQy8Fb6M/n9r0"
 }
